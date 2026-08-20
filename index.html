@@ -1,0 +1,1854 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CDB CRM">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>CDB CRM</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+:root{
+ --bg:#06101d;--panel:#0d1b2d;--panel2:#10233a;--text:#f4f7fb;--muted:#97a9c0;--line:#213752;
+ --gold:#d4ad60;--green:#39c993;--red:#ff6e77;--amber:#ffbb55;--blue:#67a9ff
+}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top right,#102a4c 0,#07111f 35%,#050c16 100%);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif}
+.wrap{max-width:1600px;margin:auto;padding:18px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.brand h1{margin:0;font-size:28px}.brand p{margin:5px 0 0;color:var(--muted)}.badge{border:1px solid #5a4828;color:#f1cf87;padding:8px 12px;border-radius:999px;background:#1b1820}
+.nav{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}.nav button{background:#152942;color:#dce9f7}.nav button.active{background:var(--gold);color:#151006}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:13px}.card{background:rgba(13,27,45,.97);border:1px solid var(--line);border-radius:17px;padding:15px;box-shadow:0 14px 40px #0004}
+.kpi{grid-column:span 2}.kpi strong{display:block;font-size:28px;margin-top:7px}.kpi small,.muted{color:var(--muted)}.side{grid-column:span 4}.main{grid-column:span 8}.full{grid-column:1/-1}
+h2,h3{margin-top:0}label{display:block;font-size:12px;color:#b9cbe0;margin:9px 0 5px}input,select,textarea{width:100%;background:#081523;border:1px solid #294462;color:white;border-radius:10px;padding:10px;outline:none}textarea{min-height:84px;resize:vertical}
+button{font:inherit;border:0;border-radius:10px;padding:9px 12px;font-weight:700;cursor:pointer}.primary{background:var(--gold);color:#151006}.secondary{background:#203a59;color:#eaf4ff}.good{background:var(--green);color:#052019}.danger{background:#51242b;color:#ffd0d3}.ghost{background:transparent;color:#d7e5f4;border:1px solid #375777}
+.row{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:#9fb2ca}.pill{display:inline-block;padding:4px 8px;border-radius:999px;background:#203752;font-size:11px}.hot{background:#4a2630;color:#ffd7dd}.warm{background:#4c3b20;color:#ffe1a4}.cold{background:#213346}.won{background:#174234;color:#aef0d4}.lost{background:#4b252a;color:#ffc0c4}
+.notice{padding:10px;border-left:3px solid var(--gold);background:#0a1827;border-radius:8px;margin:8px 0}.notice.over{border-left-color:var(--red)}.notice.today{border-left-color:var(--amber)}.notice.ok{border-left-color:var(--green)}
+.report{white-space:pre-wrap;background:#081523;border:1px solid var(--line);padding:14px;border-radius:11px;min-height:160px}.hidden{display:none!important}.right{margin-left:auto}
+.login{max-width:500px;margin:7vh auto;background:rgba(13,27,45,.98);border:1px solid var(--line);padding:24px;border-radius:20px}.login h1{margin-top:0}
+.bar{height:9px;background:#0a1623;border-radius:99px;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,#d4ad60,#f0d696)}.score{font-size:24px;font-weight:800}
+.miniGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.mini{background:#091827;border:1px solid var(--line);padding:10px;border-radius:10px}.mini b{display:block;font-size:18px}
+.agentStrong{font-weight:800;color:#f1d08a}.dangerText{color:#ff9ba1}.goodText{color:#7be0b5}
+@media(max-width:1000px){.kpi{grid-column:span 4}.side,.main{grid-column:1/-1}}@media(max-width:620px){.kpi{grid-column:span 6}.row,.row3{grid-template-columns:1fr}.wrap{padding:9px}}
+.logoMark{width:78px;height:78px;border-radius:12px;border:1px solid #2d4461;background:#091523;object-fit:contain;padding:2px}.installTip{margin-top:10px}.installBtn{display:none}.showInstall{display:inline-flex !important;align-items:center;gap:8px}.brandWrap{display:flex;gap:12px;align-items:center}.brandWrap .brand{flex:1}
+
+@keyframes leadPulse{0%,100%{box-shadow:0 0 0 0 rgba(239,190,91,0);border-color:#2d4461}50%{box-shadow:0 0 0 5px rgba(239,190,91,.24);border-color:#efbe5b}}
+.newLeadFlash{animation:leadPulse 1.15s infinite;background:rgba(239,190,91,.07)!important}
+.phoneRow{display:grid;grid-template-columns:155px 1fr;gap:8px}
+.dupSection{margin-top:12px;padding-top:10px;border-top:1px solid #29405d}
+.historyItem{padding:9px 0;border-bottom:1px solid #213752}
+@media(max-width:640px){.phoneRow{grid-template-columns:125px 1fr}}
+
+@keyframes bismillahIn{0%{opacity:0;transform:scale(.88) translateY(15px);filter:blur(8px)}45%{opacity:1;transform:scale(1.03) translateY(0);filter:blur(0)}75%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.06);pointer-events:none}}
+@keyframes glowRing{0%{transform:scale(.55);opacity:0}35%{opacity:.75}100%{transform:scale(1.45);opacity:0}}
+.bismillahSplash{position:fixed;inset:0;z-index:20000;background:radial-gradient(circle at center,#152841 0,#07111f 55%,#02070d 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;animation:bismillahIn 3.2s ease forwards}
+.bismillahArabic{position:relative;z-index:2;font-family:"Noto Naskh Arabic","Traditional Arabic","Scheherazade New",serif;font-size:clamp(38px,7vw,88px);font-weight:700;line-height:1.6;color:#efd083;text-shadow:0 0 18px rgba(239,208,131,.35),0 5px 28px #000;letter-spacing:1px;text-align:center;padding:20px}
+.bismillahSub{position:relative;z-index:2;margin-top:10px;letter-spacing:5px;color:#b9cae0;font-size:12px;font-weight:800}
+.bismillahGlow{position:absolute;width:min(70vw,650px);height:min(70vw,650px);border:2px solid rgba(239,208,131,.35);border-radius:50%;box-shadow:0 0 80px rgba(239,208,131,.12);animation:glowRing 2.6s ease-out infinite}
+.unreadNotification{animation:leadPulse 1.15s infinite;border-left:4px solid #efbe5b!important;background:rgba(239,190,91,.07)!important}
+.priceWords{display:block;margin-top:5px;color:#efcf88;font-weight:800;font-size:12px}
+.userActions{display:flex;gap:6px;flex-wrap:wrap}
+
+.clientContactProjectRow{grid-template-columns:minmax(430px,1.35fr) minmax(230px,.65fr)!important}
+.clientContactProjectRow .phoneRow{grid-template-columns:minmax(190px,.85fr) minmax(245px,1.15fr)!important}
+#contact{font-size:16px;font-weight:900;letter-spacing:.5px;min-width:0}
+#clientCountrySearch{min-width:0}
+.performanceBanner{grid-column:1/-1;position:relative;overflow:hidden;border:1px solid rgba(88,255,219,.55);background:linear-gradient(120deg,rgba(13,30,51,.98),rgba(6,20,36,.98));box-shadow:0 0 18px rgba(54,255,204,.18),inset 0 0 20px rgba(54,255,204,.06);padding:16px 18px;border-radius:15px}
+.performanceBanner:before{content:'';position:absolute;inset:-2px;background:linear-gradient(90deg,transparent,rgba(79,255,212,.24),transparent);transform:translateX(-100%);animation:neoSweep 3.4s linear infinite;pointer-events:none}
+@keyframes neoSweep{to{transform:translateX(100%)}}
+.performanceTitle{font-size:13px;text-transform:uppercase;letter-spacing:2px;color:#87f9df;font-weight:900}.performanceGrade{font-size:30px;font-weight:1000;margin-top:3px;text-shadow:0 0 14px rgba(80,255,211,.4)}
+.performanceMeta{margin-top:5px;color:#a9bdd2}.performance-low{border-color:#ff5b6b;box-shadow:0 0 20px rgba(255,64,84,.2)}.performance-low .performanceTitle,.performance-low .performanceGrade{color:#ff7a87}.performance-average .performanceGrade{color:#f0c465}.performance-high .performanceGrade,.performance-excellent .performanceGrade,.performance-great .performanceGrade{color:#56f0c2}
+.followupRedAlert{grid-column:1/-1;border:1px solid #ff5368;background:rgba(104,20,32,.25);box-shadow:0 0 18px rgba(255,56,82,.18);border-radius:13px;padding:12px 15px;font-weight:900;color:#ff9daa}.followupClear{grid-column:1/-1;border:1px solid rgba(78,224,174,.35);background:rgba(21,83,65,.17);border-radius:13px;padding:10px 15px;color:#80e9c3;font-weight:800}
+.followupAddedBtn{background:#17523f!important;color:#7df0c4!important;border-color:#2c9773!important;cursor:default!important}
+.sizeInputRow{display:grid;grid-template-columns:1fr 115px;gap:8px}
+.freezeScreen{position:fixed;inset:0;z-index:15000;background:radial-gradient(circle at 50% 35%,#142b48 0,#06101d 58%,#020811 100%);display:flex;align-items:center;justify-content:center;padding:20px}.freezeCard{width:min(650px,94vw);padding:34px 26px;text-align:center;border:1px solid #d29e45;border-radius:22px;background:rgba(7,20,35,.96);box-shadow:0 0 45px rgba(216,164,70,.20)}.freezeIcon{font-size:46px}.freezeTitle{font-size:29px;color:#f2c768;font-weight:1000;margin:12px 0 8px}.freezeText{color:#b8cada;line-height:1.7}.freezeName{color:white;font-weight:900}.freezeCheck{margin-top:17px;color:#7891aa;font-size:12px;letter-spacing:.6px}
+@media(max-width:760px){.clientContactProjectRow{grid-template-columns:1fr!important}.clientContactProjectRow .phoneRow{grid-template-columns:minmax(145px,.85fr) minmax(185px,1.15fr)!important}.performanceGrade{font-size:24px}}
+
+.inventorySizeRow{display:grid;grid-template-columns:minmax(95px,1fr) auto;gap:8px;align-items:center}
+.inventorySizeRow input{min-width:95px}
+.inventorySizeRow select{width:auto;min-width:92px;max-width:118px;padding-left:10px;padding-right:28px}
+.inventoryFieldsRow{grid-template-columns:minmax(190px,1.35fr) minmax(170px,1fr) minmax(165px,1fr)!important}
+@media(max-width:760px){.inventoryFieldsRow{grid-template-columns:1fr!important}.inventorySizeRow{grid-template-columns:minmax(110px,1fr) auto}}
+
+/* v4.4.3 responsive form alignment */
+.clientContactProjectRow{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.25fr) minmax(180px,.75fr)!important;
+  gap:12px!important;
+  align-items:end;
+}
+.clientContactProjectRow>div{min-width:0}
+.clientContactProjectRow .phoneRow{
+  display:grid!important;
+  grid-template-columns:minmax(150px,.9fr) minmax(165px,1.1fr)!important;
+  gap:8px!important;
+}
+.clientContactProjectRow input,.clientContactProjectRow select{width:100%;min-width:0}
+#clientCountrySearch{font-size:13px}
+#contact{font-size:14px;font-weight:900}
+.inventoryFieldsRow{
+  display:grid!important;
+  grid-template-columns:minmax(185px,1.15fr) minmax(155px,.95fr) minmax(145px,.9fr)!important;
+  gap:12px!important;
+  align-items:start;
+}
+.inventoryFieldsRow>div{min-width:0}
+.inventorySizeRow{
+  display:grid!important;
+  grid-template-columns:minmax(95px,1fr) max-content!important;
+  gap:7px!important;
+}
+.inventorySizeRow select{
+  width:auto!important;
+  min-width:78px!important;
+  max-width:110px!important;
+  padding-left:9px!important;
+  padding-right:25px!important;
+}
+.inventoryFilterBar{
+  display:grid;
+  grid-template-columns:minmax(150px,.9fr) minmax(210px,1.4fr) minmax(135px,.8fr) auto;
+  gap:8px;
+  align-items:end;
+  margin:14px 0 8px;
+  padding:12px;
+  background:#081727;
+  border:1px solid #203a56;
+  border-radius:13px;
+}
+.inventoryFilterBar label{margin-top:0;font-size:11px}
+.inventoryFilterBar input,.inventoryFilterBar select{width:100%;min-width:0}
+.inventoryFilteredCount{font-size:12px;color:#8fb0ce;margin:7px 0 2px}
+@media(max-width:900px){
+ .clientContactProjectRow{grid-template-columns:1fr!important}
+ .clientContactProjectRow .phoneRow{grid-template-columns:minmax(145px,.9fr) minmax(180px,1.1fr)!important}
+ .inventoryFilterBar{grid-template-columns:1fr 1fr 1fr}
+}
+@media(max-width:600px){
+ .clientContactProjectRow .phoneRow{grid-template-columns:1fr!important}
+ .inventoryFieldsRow{grid-template-columns:1fr!important}
+ .inventoryFilterBar{grid-template-columns:1fr 1fr}
+}
+
+/* v4.4.4 definitive alignment fix */
+.clientContactProjectRow{
+  display:grid!important;
+  grid-template-columns:minmax(0,2fr) minmax(180px,1fr)!important;
+  gap:12px!important;
+  align-items:start!important;
+}
+.clientContactProjectRow>div{min-width:0!important;display:flex!important;flex-direction:column!important}
+.clientContactProjectRow .phoneRow{
+  display:grid!important;
+  grid-template-columns:150px minmax(0,1fr)!important;
+  gap:8px!important;width:100%!important;
+}
+.clientContactProjectRow input,.clientContactProjectRow select{width:100%!important;min-width:0!important;box-sizing:border-box!important;height:40px!important}
+#project{height:40px!important}
+.clientPhoneHint{margin-top:6px!important;min-height:34px!important}
+
+.inventoryFourCols{
+  display:grid!important;
+  grid-template-columns:minmax(105px,.85fr) 90px minmax(150px,1fr) minmax(145px,.9fr)!important;
+  gap:10px!important;
+  align-items:start!important;
+}
+.inventoryFourCols>div{min-width:0!important}
+.inventoryFourCols input,.inventoryFourCols select{width:100%!important;min-width:0!important;box-sizing:border-box!important;height:40px!important}
+#invSizeUnit{min-width:90px!important;max-width:90px!important}
+#invStatus{min-width:145px!important}
+@media(max-width:900px){
+ .clientContactProjectRow{grid-template-columns:1fr!important}
+ .inventoryFourCols{grid-template-columns:1fr 100px 1fr 1fr!important}
+}
+@media(max-width:650px){
+ .clientContactProjectRow .phoneRow{grid-template-columns:130px minmax(0,1fr)!important}
+ .inventoryFourCols{grid-template-columns:1fr 95px!important}
+}
+
+/* v4.4.5 inventory status compact */
+.inventoryFourCols{
+  grid-template-columns:minmax(100px,.95fr) 88px minmax(145px,1.12fr) 118px!important;
+  gap:10px!important;
+}
+#invStatus{
+  width:118px!important;
+  min-width:118px!important;
+  max-width:118px!important;
+  padding-left:10px!important;
+  padding-right:26px!important;
+}
+@media(max-width:900px){
+  .inventoryFourCols{
+    grid-template-columns:minmax(100px,1fr) 90px minmax(145px,1fr) 118px!important;
+  }
+}
+@media(max-width:650px){
+  .inventoryFourCols{
+    grid-template-columns:1fr 95px!important;
+  }
+  #invStatus{
+    width:100%!important;
+    min-width:0!important;
+    max-width:none!important;
+  }
+}
+</style>
+</head>
+<body>
+<div id="bismillahSplash" class="bismillahSplash">
+  <div class="bismillahGlow"></div>
+  <div class="bismillahArabic">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+  <div class="bismillahSub">CDB PROPERTIES CRM</div>
+</div>
+
+<div id="loginScreen" class="login">
+  <div class="brandWrap"><img src="data:image/png;base64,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" alt="CDB Logo" class="logoMark" style="display:block;flex:0 0 auto"><div><h1 style="margin:0">CDB Properties CRM</h1><p class="muted" style="margin:6px 0 0">Installable App for Android, iPhone & PC</p></div></div>
+  <p class="muted">Classic Dashboard • Cloud Multi-Device</p><div style="margin:10px 0 4px;color:#f1cf87;font-weight:800">CDB Official CRM</div>
+  <div id="dbStatus" class="notice ok">Cloud ready — login to connect.</div>
+  <label>Email</label><input id="email" type="email" placeholder="Email">
+  <label>Password</label><input id="password" type="password" placeholder="Password">
+  <div class="actions"><button class="primary" onclick="login()">Login</button><button class="ghost" onclick="forgotPassword()">Forgot Password</button></div>
+  <p id="loginMsg" class="muted"></p>
+<div id="iosInstallTip" class="notice hidden installTip">On iPhone/iPad: open in Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>.</div>
+    <div id="recoveryBox" class="hidden">
+      <h3>Set New Password</h3>
+      <label>New Password</label><input id="newPassword" type="password" placeholder="Minimum 6 characters">
+      <label>Confirm Password</label><input id="confirmPassword" type="password">
+      <div class="actions"><button class="primary" onclick="saveRecoveredPassword()">Update Password</button></div>
+    </div>
+</div>
+<div id="accountFreeze" class="freezeScreen hidden">
+ <div class="freezeCard">
+  <div class="freezeIcon">⛔</div>
+  <div class="freezeTitle">ACCOUNT ON HOLD / FROZEN</div>
+  <div class="freezeText"><span class="freezeName" id="freezeUserName">User</span>, your CDB CRM account has been placed on hold by management.<br>You cannot access CRM data until the Admin or CRM Manager activates your account.<br><b>Please contact Admin.</b></div>
+  <div class="freezeCheck">This screen will stay here and automatically check for account reactivation.</div>
+  <div class="actions" style="justify-content:center;margin-top:20px">
+   <button class="primary" onclick="backToLoginFromFreeze()">← Back to Login</button>
+  </div>
+ </div>
+</div>
+
+<div id="app" class="wrap hidden">
+ <div class="top">
+  <div class="brandWrap"><img src="data:image/png;base64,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" alt="CDB Logo" class="logoMark" style="display:block;flex:0 0 auto"><div class="brand">
+    <h1>CDB Properties</h1>
+    <p>CRM Cloud — Logged in as <b id="loggedName"></b> <span id="rolePill" class="pill"></span> • Last login: <span id="lastLogin">—</span></p>
+  </div></div>
+  <div class="actions"><span class="badge">CDB CRM • Daily Progress Desk</span><button id="installBtn" class="primary installBtn" onclick="installApp()">Install App</button><button class="ghost" onclick="logout()">Logout</button></div>
+ </div>
+
+ <div class="nav">
+  <button class="active" onclick="showTab('dashboard',this)">Dashboard</button>
+  <button onclick="showTab('clients',this)">Clients</button>
+  <button onclick="showTab('followups',this)">Follow-ups</button>
+  <button onclick="showTab('activity',this)">Call / WhatsApp Log</button>
+  <button onclick="showTab('daily',this)">Daily Report</button>
+  <button onclick="showTab('weekly',this)">Weekly</button>
+  <button onclick="showTab('ranking',this)">Monthly Ranking</button>
+  <button onclick="showTab('inventory',this)">Inventory</button>
+  <button onclick="showTab('notifications',this)">Notifications <span id="notifBadge" class="pill hidden">0</span></button>
+  <button id="loginHistoryNav" onclick="showTab('logins',this)">Login History</button>
+  <button id="auditNav" onclick="showTab('audit',this)">Deletion Audit</button>
+  <button id="usersNav" onclick="showTab('users',this)">Users & Roles</button>
+  <button onclick="showTab('profile',this)">My Profile</button>
+ </div>
+
+ <section id="dashboard" class="tab">
+  <div class="grid">
+   <div id="dailyPerformanceBanner" class="performanceBanner"><div class="performanceTitle">Today Performance</div><div class="performanceGrade">Calculating...</div></div>
+   <div id="dashboardFollowupAlert" class="followupClear">Follow-up status loading...</div>
+   <div class="card kpi"><small>Clients</small><strong id="kClients">0</strong></div>
+   <div class="card kpi"><small>Hot Leads</small><strong id="kHot">0</strong></div>
+   <div class="card kpi"><small>Today</small><strong id="kToday">0</strong></div>
+   <div class="card kpi"><small>Overdue</small><strong id="kOver">0</strong></div>
+   <div class="card kpi"><small>Won</small><strong id="kWon">0</strong></div>
+   <div class="card kpi"><small>This Month Calls</small><strong id="kCalls">0</strong></div>
+   <div class="card main"><h3>Priority Follow-ups</h3><div id="priority"></div></div>
+   <div class="card side"><h3>Performance Snapshot</h3><div id="snapshot"></div><hr style="border:0;border-top:1px solid var(--line);margin:14px 0"><h3>Overall Summary</h3><div id="overallSummary"></div></div>
+  </div>
+ </section>
+
+ <section id="clients" class="tab hidden">
+  <div class="grid">
+   <div class="card side">
+    <h3>Add Client</h3>
+    <label>Client Name</label><input id="clientName">
+    <div class="row clientContactProjectRow"><div><label>Client Mobile</label>
+<div class="phoneRow">
+<input id="clientCountrySearch" list="countryCodeList" value="Pakistan (+92)" placeholder="Search country: France, UAE, +33...">
+<datalist id="countryCodeList">
+<option value="Afghanistan (+93)"></option>
+<option value="Albania (+355)"></option>
+<option value="Algeria (+213)"></option>
+<option value="American Samoa (+1684)"></option>
+<option value="Andorra (+376)"></option>
+<option value="Angola (+244)"></option>
+<option value="Anguilla (+1264)"></option>
+<option value="Antigua and Barbuda (+1268)"></option>
+<option value="Argentina (+54)"></option>
+<option value="Armenia (+374)"></option>
+<option value="Aruba (+297)"></option>
+<option value="Australia (+61)"></option>
+<option value="Austria (+43)"></option>
+<option value="Azerbaijan (+994)"></option>
+<option value="Bahamas (+1242)"></option>
+<option value="Bahrain (+973)"></option>
+<option value="Bangladesh (+880)"></option>
+<option value="Barbados (+1246)"></option>
+<option value="Belarus (+375)"></option>
+<option value="Belgium (+32)"></option>
+<option value="Belize (+501)"></option>
+<option value="Benin (+229)"></option>
+<option value="Bermuda (+1441)"></option>
+<option value="Bhutan (+975)"></option>
+<option value="Bolivia (+591)"></option>
+<option value="Bosnia and Herzegovina (+387)"></option>
+<option value="Botswana (+267)"></option>
+<option value="Brazil (+55)"></option>
+<option value="British Virgin Islands (+1284)"></option>
+<option value="Brunei (+673)"></option>
+<option value="Bulgaria (+359)"></option>
+<option value="Burkina Faso (+226)"></option>
+<option value="Burundi (+257)"></option>
+<option value="Cambodia (+855)"></option>
+<option value="Cameroon (+237)"></option>
+<option value="Canada (+1)"></option>
+<option value="Cape Verde (+238)"></option>
+<option value="Cayman Islands (+1345)"></option>
+<option value="Central African Republic (+236)"></option>
+<option value="Chad (+235)"></option>
+<option value="Chile (+56)"></option>
+<option value="China (+86)"></option>
+<option value="Colombia (+57)"></option>
+<option value="Comoros (+269)"></option>
+<option value="Congo - Brazzaville (+242)"></option>
+<option value="Congo - Kinshasa (+243)"></option>
+<option value="Cook Islands (+682)"></option>
+<option value="Costa Rica (+506)"></option>
+<option value="Croatia (+385)"></option>
+<option value="Cuba (+53)"></option>
+<option value="Curaçao (+599)"></option>
+<option value="Cyprus (+357)"></option>
+<option value="Czechia (+420)"></option>
+<option value="Denmark (+45)"></option>
+<option value="Djibouti (+253)"></option>
+<option value="Dominica (+1767)"></option>
+<option value="Dominican Republic (+1809)"></option>
+<option value="Dominican Republic (+1829)"></option>
+<option value="Dominican Republic (+1849)"></option>
+<option value="Ecuador (+593)"></option>
+<option value="Egypt (+20)"></option>
+<option value="El Salvador (+503)"></option>
+<option value="Equatorial Guinea (+240)"></option>
+<option value="Eritrea (+291)"></option>
+<option value="Estonia (+372)"></option>
+<option value="Eswatini (+268)"></option>
+<option value="Ethiopia (+251)"></option>
+<option value="Falkland Islands (+500)"></option>
+<option value="Faroe Islands (+298)"></option>
+<option value="Fiji (+679)"></option>
+<option value="Finland (+358)"></option>
+<option value="France (+33)"></option>
+<option value="French Guiana (+594)"></option>
+<option value="French Polynesia (+689)"></option>
+<option value="Gabon (+241)"></option>
+<option value="Gambia (+220)"></option>
+<option value="Georgia (+995)"></option>
+<option value="Germany (+49)"></option>
+<option value="Ghana (+233)"></option>
+<option value="Gibraltar (+350)"></option>
+<option value="Greece (+30)"></option>
+<option value="Greenland (+299)"></option>
+<option value="Grenada (+1473)"></option>
+<option value="Guadeloupe (+590)"></option>
+<option value="Guam (+1671)"></option>
+<option value="Guatemala (+502)"></option>
+<option value="Guernsey (+44)"></option>
+<option value="Guinea (+224)"></option>
+<option value="Guinea-Bissau (+245)"></option>
+<option value="Guyana (+592)"></option>
+<option value="Haiti (+509)"></option>
+<option value="Honduras (+504)"></option>
+<option value="Hong Kong (+852)"></option>
+<option value="Hungary (+36)"></option>
+<option value="Iceland (+354)"></option>
+<option value="India (+91)"></option>
+<option value="Indonesia (+62)"></option>
+<option value="Iran (+98)"></option>
+<option value="Iraq (+964)"></option>
+<option value="Ireland (+353)"></option>
+<option value="Isle of Man (+44)"></option>
+<option value="Israel (+972)"></option>
+<option value="Italy (+39)"></option>
+<option value="Ivory Coast (+225)"></option>
+<option value="Jamaica (+1876)"></option>
+<option value="Jamaica (+1658)"></option>
+<option value="Japan (+81)"></option>
+<option value="Jersey (+44)"></option>
+<option value="Jordan (+962)"></option>
+<option value="Kazakhstan (+7)"></option>
+<option value="Kenya (+254)"></option>
+<option value="Kiribati (+686)"></option>
+<option value="Kosovo (+383)"></option>
+<option value="Kuwait (+965)"></option>
+<option value="Kyrgyzstan (+996)"></option>
+<option value="Laos (+856)"></option>
+<option value="Latvia (+371)"></option>
+<option value="Lebanon (+961)"></option>
+<option value="Lesotho (+266)"></option>
+<option value="Liberia (+231)"></option>
+<option value="Libya (+218)"></option>
+<option value="Liechtenstein (+423)"></option>
+<option value="Lithuania (+370)"></option>
+<option value="Luxembourg (+352)"></option>
+<option value="Macau (+853)"></option>
+<option value="Madagascar (+261)"></option>
+<option value="Malawi (+265)"></option>
+<option value="Malaysia (+60)"></option>
+<option value="Maldives (+960)"></option>
+<option value="Mali (+223)"></option>
+<option value="Malta (+356)"></option>
+<option value="Marshall Islands (+692)"></option>
+<option value="Martinique (+596)"></option>
+<option value="Mauritania (+222)"></option>
+<option value="Mauritius (+230)"></option>
+<option value="Mayotte (+262)"></option>
+<option value="Mexico (+52)"></option>
+<option value="Micronesia (+691)"></option>
+<option value="Moldova (+373)"></option>
+<option value="Monaco (+377)"></option>
+<option value="Mongolia (+976)"></option>
+<option value="Montenegro (+382)"></option>
+<option value="Montserrat (+1664)"></option>
+<option value="Morocco (+212)"></option>
+<option value="Mozambique (+258)"></option>
+<option value="Myanmar (+95)"></option>
+<option value="Namibia (+264)"></option>
+<option value="Nauru (+674)"></option>
+<option value="Nepal (+977)"></option>
+<option value="Netherlands (+31)"></option>
+<option value="New Caledonia (+687)"></option>
+<option value="New Zealand (+64)"></option>
+<option value="Nicaragua (+505)"></option>
+<option value="Niger (+227)"></option>
+<option value="Nigeria (+234)"></option>
+<option value="Niue (+683)"></option>
+<option value="North Korea (+850)"></option>
+<option value="North Macedonia (+389)"></option>
+<option value="Northern Mariana Islands (+1670)"></option>
+<option value="Norway (+47)"></option>
+<option value="Oman (+968)"></option>
+<option value="Pakistan (+92)"></option>
+<option value="Palau (+680)"></option>
+<option value="Palestine (+970)"></option>
+<option value="Panama (+507)"></option>
+<option value="Papua New Guinea (+675)"></option>
+<option value="Paraguay (+595)"></option>
+<option value="Peru (+51)"></option>
+<option value="Philippines (+63)"></option>
+<option value="Poland (+48)"></option>
+<option value="Portugal (+351)"></option>
+<option value="Puerto Rico (+1787)"></option>
+<option value="Puerto Rico (+1939)"></option>
+<option value="Qatar (+974)"></option>
+<option value="Réunion (+262)"></option>
+<option value="Romania (+40)"></option>
+<option value="Russia (+7)"></option>
+<option value="Rwanda (+250)"></option>
+<option value="Saint Barthélemy (+590)"></option>
+<option value="Saint Helena (+290)"></option>
+<option value="Saint Kitts and Nevis (+1869)"></option>
+<option value="Saint Lucia (+1758)"></option>
+<option value="Saint Martin (+590)"></option>
+<option value="Saint Pierre and Miquelon (+508)"></option>
+<option value="Saint Vincent and the Grenadines (+1784)"></option>
+<option value="Samoa (+685)"></option>
+<option value="San Marino (+378)"></option>
+<option value="São Tomé and Príncipe (+239)"></option>
+<option value="Saudi Arabia (+966)"></option>
+<option value="Senegal (+221)"></option>
+<option value="Serbia (+381)"></option>
+<option value="Seychelles (+248)"></option>
+<option value="Sierra Leone (+232)"></option>
+<option value="Singapore (+65)"></option>
+<option value="Sint Maarten (+1721)"></option>
+<option value="Slovakia (+421)"></option>
+<option value="Slovenia (+386)"></option>
+<option value="Solomon Islands (+677)"></option>
+<option value="Somalia (+252)"></option>
+<option value="South Africa (+27)"></option>
+<option value="South Korea (+82)"></option>
+<option value="South Sudan (+211)"></option>
+<option value="Spain (+34)"></option>
+<option value="Sri Lanka (+94)"></option>
+<option value="Sudan (+249)"></option>
+<option value="Suriname (+597)"></option>
+<option value="Sweden (+46)"></option>
+<option value="Switzerland (+41)"></option>
+<option value="Syria (+963)"></option>
+<option value="Taiwan (+886)"></option>
+<option value="Tajikistan (+992)"></option>
+<option value="Tanzania (+255)"></option>
+<option value="Thailand (+66)"></option>
+<option value="Timor-Leste (+670)"></option>
+<option value="Togo (+228)"></option>
+<option value="Tokelau (+690)"></option>
+<option value="Tonga (+676)"></option>
+<option value="Trinidad and Tobago (+1868)"></option>
+<option value="Tunisia (+216)"></option>
+<option value="Türkiye (+90)"></option>
+<option value="Turkmenistan (+993)"></option>
+<option value="Turks and Caicos Islands (+1649)"></option>
+<option value="Tuvalu (+688)"></option>
+<option value="Uganda (+256)"></option>
+<option value="Ukraine (+380)"></option>
+<option value="United Arab Emirates (+971)"></option>
+<option value="United Kingdom (+44)"></option>
+<option value="United States (+1)"></option>
+<option value="Uruguay (+598)"></option>
+<option value="US Virgin Islands (+1340)"></option>
+<option value="Uzbekistan (+998)"></option>
+<option value="Vanuatu (+678)"></option>
+<option value="Vatican City (+39)"></option>
+<option value="Venezuela (+58)"></option>
+<option value="Vietnam (+84)"></option>
+<option value="Wallis and Futuna (+681)"></option>
+<option value="Yemen (+967)"></option>
+<option value="Zambia (+260)"></option>
+<option value="Zimbabwe (+263)"></option>
+</datalist>
+<input id="contact" inputmode="tel" placeholder="Mobile number">
+</div>
+<p class="muted clientPhoneHint">Saved in exact international format, e.g. +923224222522.</p></div><div><label>Project</label><input id="project"></div></div>
+    <div class="row3">
+      <div><label>Lead Type</label><select id="leadType"><option>Apartment</option><option>Plot</option><option>House</option><option>Shop</option><option>Office</option><option>Food Court</option><option>Penthouse</option><option>Commercial Unit</option><option>Other</option></select></div>
+      <div><label>Interest</label><select id="interest"><option>Hot</option><option>Warm</option><option>Cold</option><option>Not Interested</option></select></div>
+      <div><label>Status</label><select id="status"><option>New</option><option>Contacted</option><option>Follow-up</option><option>Meeting</option><option>Site Visit</option><option>Negotiation</option><option>Won</option><option>Lost</option></select></div>
+      <div><label>Agent</label><select id="agent"></select></div>
+    </div>
+    <label>Remarks</label><textarea id="remarks"></textarea>
+    <div class="row"><div><label>Follow-up Date</label><input id="followDate" type="date"></div><div><label>Time</label><input id="followTime" type="time"></div></div>
+    <label>Next Action</label><select id="nextAction">
+<option value="Call">Call</option><option value="WhatsApp">WhatsApp</option><option value="Site Visit">Site Visit</option><option value="Meeting">Meeting</option><option value="Send Details">Send Details / Payment Plan</option><option value="Negotiation">Negotiation</option><option value="Payment Follow-up">Payment Follow-up</option><option value="Payment Collected">Payment Collected</option><option value="Token / Booking">Token / Booking</option><option value="Document Collection">Document Collection</option><option value="Revisit">Revisit Client</option><option value="Follow-up Required">Follow-up Required</option>
+</select>
+    <div class="actions"><button class="primary" onclick="saveClient()">Save Client</button></div>
+   </div>
+   <div class="card main">
+    <h3>Client Pipeline</h3>
+    <div style="overflow:auto"><table><thead><tr><th>Client</th><th>Type</th><th>Project</th><th>Interest</th><th>Status</th><th>Agent</th><th>Follow-up</th><th>Remarks</th><th>Actions</th></tr></thead><tbody id="clientRows"></tbody></table></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="followups" class="tab hidden">
+  <div class="card full"><h3>Follow-up Center</h3><div id="followupCenter"></div></div>
+ </section>
+
+ <section id="activity" class="tab hidden">
+  <div class="notice today" style="margin-bottom:12px"><b>Mobile Quick Capture</b><br>
+  <span class="muted">For now, use Add Client after a normal phone/WhatsApp contact. Automatic detection of personal incoming calls or personal WhatsApp messages requires the Android native app / supported WhatsApp Business integration; the browser CRM cannot read those private system logs automatically.</span></div>
+  <div class="grid">
+   <div class="card side">
+    <h3>Log Activity</h3>
+    <label>Client</label><select id="activityClient"></select>
+    <div class="row"><div><label>Type</label><select id="activityType"><option>Call</option><option>WhatsApp</option><option>Meeting</option><option>Site Visit</option><option>Email</option></select></div><div><label>Outcome</label><select id="activityOutcome"><option>Connected</option><option>No Answer</option><option>Interested</option><option>Follow-up Required</option><option>Meeting Fixed</option><option>Not Interested</option><option>Closed</option></select></div></div>
+    <label>Notes</label><textarea id="activityNotes"></textarea>
+    <div class="actions"><button class="primary" onclick="saveActivity()">Save Activity</button></div>
+   </div>
+   <div class="card main"><h3>Complete Activity History</h3><div style="overflow:auto"><table><thead><tr><th>Date/Time</th><th>Client</th><th>Type</th><th>Outcome</th><th>Agent</th><th>Notes</th><th>Actions</th></tr></thead><tbody id="activityRows"></tbody></table></div></div>
+  </div>
+ </section>
+
+ <section id="daily" class="tab hidden">
+  <div class="grid">
+   <div class="card side"><h3>Daily Report</h3><label>Date</label><input type="date" id="dailyDate"><label>Agent</label><select id="dailyAgent"></select><label>Extra Notes</label><textarea id="dailyExtra"></textarea><div class="actions"><button class="primary" onclick="generateDaily()">Generate</button></div></div>
+   <div class="card main"><h3>Daily Progress Report</h3><div id="dailyReport" class="report"></div><div class="actions"><button class="secondary" onclick="copyReport('dailyReport')">Copy</button><button class="good" onclick="shareReportWhatsApp('dailyReport')">Share WhatsApp</button><button class="ghost" onclick="window.print()">Print / PDF</button></div></div>
+  </div>
+ </section>
+
+ <section id="weekly" class="tab hidden">
+  <div class="grid"><div class="card side"><h3>Weekly Performance</h3><label>Week Starting</label><input type="date" id="weekStart"><label>Agent</label><select id="weekAgent"></select><div class="actions"><button class="primary" onclick="generateWeekly()">Generate</button></div></div><div class="card main"><h3>Weekly Review</h3><div id="weeklyReport" class="report"></div><div class="actions"><button class="secondary" onclick="copyReport('weeklyReport')">Copy</button><button class="good" onclick="shareReportWhatsApp('weeklyReport')">Share WhatsApp</button><button class="ghost" onclick="window.print()">Print / PDF</button></div></div></div>
+ </section>
+
+ <section id="ranking" class="tab hidden">
+  <div class="card full"><h3 id="rankingHeading">Monthly Agent Ranking</h3><label>Month</label><input type="month" id="rankMonth" style="max-width:250px"><div class="actions"><button class="primary" onclick="renderRanking()">Refresh Ranking</button></div><div id="rankingTable" style="margin-top:12px"></div></div>
+ </section>
+
+ <section id="inventory" class="tab hidden">
+  <div class="grid">
+   <div class="card side">
+    <h3 id="inventoryFormTitle">Add Inventory</h3><div id="inventoryEditNotice" class="notice hidden">Editing inventory item. Save to update or Cancel Edit.</div>
+    <label>Type</label><select id="invType"><option>Apartment</option><option>Plot</option><option>House</option><option>Shop</option><option>Office</option><option>Food Court</option><option>Penthouse</option><option>Commercial Unit</option></select>
+    <div class="row" style="grid-template-columns:1fr 1fr;gap:12px"><div><label>Project</label><input id="invProject"></div><div><label>Location</label><input id="invLocation"></div></div>
+    <div class="inventoryFourCols">
+<div><label>Size</label><input id="invSize" inputmode="decimal" placeholder="e.g. 600"></div>
+<div><label>Unit</label><select id="invSizeUnit"><option value="sqft">sqft</option><option value="sqyrd">sqyrd</option><option value="marla">Marla</option><option value="kanal">Kanal</option><option value="acre">Acres</option></select></div>
+<div><label>Price</label><input id="invPrice" inputmode="numeric" placeholder="e.g. 120000"><span id="invPriceWords" class="priceWords"></span></div>
+<div><label>Status</label><select id="invStatus"><option>Available</option><option>Reserved</option><option>Sold</option><option>Hold</option></select></div>
+</div>
+    <label>Owner / Seller Contact</label><input id="invContact">
+    <label>Assigned Agent</label><select id="invAgent"></select>
+    <label>Remarks</label><textarea id="invRemarks"></textarea>
+    <div class="actions"><button class="primary" id="saveInventoryBtn" onclick="saveInventory()">Save Inventory</button><button class="ghost hidden" id="cancelInventoryEditBtn" onclick="cancelInventoryEdit()">Cancel Edit</button></div>
+   </div>
+   <div class="card main"><h3>Central Inventory</h3>
+<div id="inventorySummary" class="miniGrid"></div>
+<div class="inventoryFilterBar">
+ <div><label>Property Type</label><select id="inventoryFilterType" onchange="renderInventory()"><option value="ALL">All Types</option><option>Apartment</option><option>Plot</option><option>House</option><option>Shop</option><option>Office</option><option>Food Court</option><option>Penthouse</option><option>Commercial Unit</option></select></div>
+ <div><label>Project / Location</label><input id="inventoryFilterSearch" placeholder="Search project/location" oninput="renderInventory()"></div>
+ <div><label>Status</label><select id="inventoryFilterStatus" onchange="renderInventory()"><option value="ALL">All Status</option><option>Available</option><option>Reserved</option><option>Sold</option><option>Hold</option></select></div>
+ <div><button class="ghost" onclick="resetInventoryFilters()">Reset</button></div>
+</div>
+<div id="inventoryFilteredCount" class="inventoryFilteredCount"></div>
+<div style="overflow:auto;margin-top:8px"><table><thead><tr><th>Type</th><th>Project</th><th>Location</th><th>Size</th><th>Price</th><th>Status</th><th>Assigned To</th><th>Assigned By</th><th>Contact</th><th>Actions</th></tr></thead><tbody id="inventoryRows"></tbody></table></div></div>
+  </div>
+ </section>
+
+
+
+
+ <section id="notifications" class="tab hidden">
+  <div class="card full">
+   <div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap">
+    <h3>Notifications</h3>
+    <button class="secondary" onclick="markAllNotificationsRead()">Mark All Read</button>
+   </div>
+   <div id="notificationsList"></div>
+  </div>
+ </section>
+
+ <section id="profile" class="tab hidden">
+  <div class="grid">
+   <div class="card side">
+    <h3>My Profile</h3>
+    <label>Display Name</label><input id="myDisplayName">
+    <label>Mobile Number <b style="color:#f2c86b">*</b></label><input id="myMobile" placeholder="03XXXXXXXXX / +92...">
+    <div class="actions"><button class="primary" onclick="saveMyProfile()">Save Profile</button></div>
+    <p class="muted">Mobile number is mandatory for every account.</p>
+   </div>
+   <div class="card side">
+    <h3>Change Password</h3>
+    <label>New Password</label><input id="myNewPassword" type="password" placeholder="Minimum 6 characters">
+    <label>Confirm Password</label><input id="myConfirmPassword" type="password">
+    <div class="actions"><button class="primary" onclick="changeMyPassword()">Change Password</button></div>
+    <p class="muted">Only your own logged-in account password can be changed here.</p>
+   </div>
+   <div class="card main">
+    <h3>Current Session</h3>
+    <div id="mySessionInfo" class="report"></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="users" class="tab hidden">
+  <div class="grid">
+   <div class="card side">
+    <h3>Create User</h3>
+    <p class="muted">Manager and CRM Manager can create new accounts.</p>
+    <label>Full Name</label><input id="uName" placeholder="Agent / Manager name">
+    <label>Email</label><input id="uEmail" type="email" placeholder="name@company.com">
+    <label>Mobile Number <b style="color:#f2c86b">*</b></label><input id="uMobile" placeholder="03XXXXXXXXX / +92...">
+    <label>Temporary Password</label><input id="uPassword" type="password" placeholder="Minimum 6 characters">
+    <label>Role</label>
+    <select id="uRole">
+      <option value="agent">Agent</option>
+      <option value="dpr_manager">DPR Manager</option>
+      <option value="crm_manager">CRM Manager</option>
+    </select>
+    <div class="actions"><button class="primary" onclick="createManagedUser()">Create User</button></div>
+    <div id="userCreateMsg" class="muted" style="margin-top:10px"></div>
+   </div>
+   <div class="card main">
+    <h3>Users & Access</h3>
+    <div class="notice">
+      <b>Access model</b><br>
+      CDB CRM Manager: full control + user management<br>
+      CRM Manager: full Admin rights including users, login history and deletion controls<br>
+      DPR Manager: team reports/performance/ranking, read-only operational visibility<br>
+      CRM Manager: full Admin rights • Agent: own clients, activities, follow-ups, reports and inventory only
+    </div>
+    <div style="overflow:auto"><table>
+      <thead><tr><th>Name</th><th>Email</th><th>Mobile</th><th>Role</th><th>Last Login</th><th>Status</th><th>Admin Controls</th></tr></thead>
+      <tbody id="usersRows"></tbody>
+    </table></div>
+   </div>
+  </div>
+ </section>
+
+
+ <section id="audit" class="tab hidden">
+  <div class="card full">
+   <h3>Deletion Audit Log</h3>
+   <p class="muted">Every management deletion is permanently recorded with the user name, date/time and deleted item.</p>
+   <div style="overflow:auto"><table>
+    <thead><tr><th>Deleted At</th><th>Deleted By</th><th>Type</th><th>Item</th></tr></thead>
+    <tbody id="auditRows"></tbody>
+   </table></div>
+  </div>
+ </section>
+
+ <section id="logins" class="tab hidden">
+  <div class="card full"><h3>Login History</h3><div style="overflow:auto"><table><thead><tr><th>User</th><th>Role</th><th>Login Time</th><th>Device</th></tr></thead><tbody id="loginRows"></tbody></table></div></div>
+ </section>
+</div>
+
+<script>
+const SUPABASE_URL="https://qkpqgrzefxycmgymcbca.supabase.co";
+const SUPABASE_ANON_KEY="sb_publishable_tKtie_wfBPBr0DpB7rZy9g_UsM9Nmsr";
+const IS_LOCAL_FILE = ['file:','blob:'].includes(location.protocol);
+const sb=supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY,{auth:{
+  persistSession:!IS_LOCAL_FILE,
+  autoRefreshToken:!IS_LOCAL_FILE,
+  detectSessionInUrl:!IS_LOCAL_FILE
+}});
+const $=id=>document.getElementById(id);
+let me=null,profiles=[],clients=[],activities=[],inventory=[],notifications=[],deletionAudit=[],editingInventoryId=null;
+const today=()=>new Date().toISOString().slice(0,10);
+const esc=s=>(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const fmt=d=>d?new Date(d+'T00:00:00').toLocaleDateString():'—';
+let deferredPrompt=null;
+function isIos(){return /iphone|ipad|ipod/i.test(navigator.userAgent);}
+function isInStandaloneMode(){return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone===true;}
+async function registerPWA(){
+  if('serviceWorker' in navigator){
+    try{await navigator.serviceWorker.register('sw.js');}catch(e){}
+  }
+  window.addEventListener('beforeinstallprompt',(e)=>{
+    e.preventDefault();
+    deferredPrompt=e;
+    installBtn.classList.add('showInstall');
+  });
+  if(isIos() && !isInStandaloneMode()){
+    iosInstallTip.classList.remove('hidden');
+  }
+}
+async function installApp(){
+  if(!deferredPrompt){
+    if(isIos()){ iosInstallTip.classList.remove('hidden'); alert('On iPhone/iPad: open this CRM in Safari and choose Share > Add to Home Screen.'); return; }
+    alert('Install prompt is not available yet. Open the CRM from a secure HTTPS URL and use Chrome/Edge on Android or PC.');
+    return;
+  }
+  deferredPrompt.prompt();
+  await deferredPrompt.userChoice;
+  deferredPrompt=null;
+  installBtn.classList.remove('showInstall');
+}
+
+
+const roleLabel=r=>({
+  manager:'CDB CRM Manager',
+  crm_manager:'CRM Manager',
+  dpr_manager:'DPR Manager',
+  agent:'Agent'
+}[r]||r);
+
+function canViewAll(){
+  return ['manager','crm_manager','dpr_manager'].includes(me?.role);
+}
+function canOperateAll(){
+  return ['manager','crm_manager'].includes(me?.role);
+}
+function isSuperManager(){
+  return ['manager','crm_manager'].includes(me?.role);
+}
+
+function detectDevice(){
+  const ua=navigator.userAgent||'';
+  const platform=navigator.userAgentData?.platform || navigator.platform || 'Unknown';
+  let browser='Browser';
+  if(/Edg\/(\d+)/.test(ua)) browser='Edge '+RegExp.$1;
+  else if(/Chrome\/(\d+)/.test(ua)) browser='Chrome '+RegExp.$1;
+  else if(/Firefox\/(\d+)/.test(ua)) browser='Firefox '+RegExp.$1;
+  else if(/Version\/(\d+).+Safari/.test(ua)) browser='Safari '+RegExp.$1;
+
+  let os='Unknown OS';
+  if(/Windows NT 10.0/.test(ua)) os='Windows 10/11';
+  else if(/Android/.test(ua)) os='Android';
+  else if(/iPhone|iPad|iPod/.test(ua)) os='iOS/iPadOS';
+  else if(/Mac OS X/.test(ua)) os='macOS';
+  else if(/Linux/.test(ua)) os='Linux';
+
+  const mobile=/Mobi|Android|iPhone|iPad|iPod/i.test(ua);
+  const deviceType=mobile?'Mobile / Tablet':'Desktop / Laptop';
+  const screenSize=`${screen.width}×${screen.height}`;
+  return {
+    label:`${os} • ${browser} • ${deviceType}`,
+    platform, browser, deviceType, screenSize, ua
+  };
+}
+
+
+
+function showTab(id,b){document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));$(id).classList.remove('hidden');document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');}
+async function checkDb(){
+ dbStatus.textContent='Checking cloud database...';
+ dbStatus.className='notice';
+ const timeoutMs=7000;
+ const timeout=new Promise((_,reject)=>setTimeout(()=>reject(new Error('timeout')),timeoutMs));
+ try{
+   const result=await Promise.race([
+     sb.from('profiles').select('id').limit(1),
+     timeout
+   ]);
+   const error=result?.error;
+   if(error){
+     dbStatus.textContent='Cloud connection unavailable. Open the hosted CRM link.';
+     dbStatus.className='notice over';
+     return;
+   }
+   dbStatus.textContent='Cloud database connected.';
+   dbStatus.className='notice ok';
+ }catch(err){
+   dbStatus.textContent='Cloud connection unavailable. Open the hosted CRM link.';
+   dbStatus.className='notice over';
+ }
+}
+async function login(){
+ loginMsg.textContent='Signing in...';
+ try{
+   const {data,error}=await sb.auth.signInWithPassword({email:email.value.trim(),password:password.value});
+   if(error){loginMsg.textContent=error.message;return}
+   if(!data?.user){loginMsg.textContent='Login succeeded but user session was not returned.';return}
+   loginMsg.textContent='Login successful. Loading CRM...';
+   await boot(data.user);
+ }catch(err){
+   loginMsg.textContent='Could not complete login on this device. '+(err?.message||'Please try again.');
+ }
+}
+
+async function backToLoginFromFreeze(){
+  try{ await sb.auth.signOut(); }catch(e){}
+  me=null;
+  accountFreeze.classList.add('hidden');
+  app.classList.add('hidden');
+  loginScreen.classList.remove('hidden');
+  loginPassword.value='';
+  loginMsg.textContent='Account signed out. Login with another account.';
+}
+
+async function logout(){await sb.auth.signOut();location.reload()}
+async function boot(user){
+ let {data:p,error}=await sb.from('profiles').select('*').eq('id',user.id).single();
+ if(error){loginMsg.textContent='CRM profile not found for this login. Create/assign profile in Supabase first.';return}
+ me=p;
+ if(me.is_active===false){
+   loginScreen.classList.add('hidden');app.classList.add('hidden');accountFreeze.classList.remove('hidden');
+   freezeUserName.textContent=me.full_name||'User';
+   return;
+ }
+ accountFreeze.classList.add('hidden');
+ loggedName.textContent=isSuperManager()?'CDB CRM':me.full_name;
+ rolePill.textContent=roleLabel(me.role);
+ loginHistoryNav.style.display=isSuperManager()?'inline-block':'none';
+ usersNav.style.display=isSuperManager()?'inline-block':'none';
+ rankingHeading.textContent=canViewAll()?'Monthly Agent Ranking':'My Monthly Performance';
+
+ // Role-specific navigation
+ const navButtons=[...document.querySelectorAll('.nav button')];
+ const byText=t=>navButtons.find(b=>b.textContent.trim()===t);
+ if(me.role==='dpr_manager'){
+   ['Clients','Call / WhatsApp Log','Inventory'].forEach(t=>{let b=byText(t);if(b)b.style.display='none'});
+ }
+ lastLogin.textContent=me.last_login_at?new Date(me.last_login_at).toLocaleString():'First login';
+ myDisplayName.value=me.full_name;
+ myMobile.value=me.mobile||'';
+ if(!me.mobile){
+   setTimeout(()=>alert('Mobile number is mandatory. Please open My Profile and add your mobile number.'),400);
+ }
+ const currentDev=detectDevice();
+ mySessionInfo.textContent=`User: ${me.full_name}
+Role: ${roleLabel(me.role)}
+Mobile: ${me.mobile||'Not set'}
+Device: ${currentDev.label}
+Platform: ${currentDev.platform}
+Screen: ${currentDev.screenSize}
+Session started: ${new Date().toLocaleString()}`;
+ const dev=detectDevice();
+ await sb.from('login_history').insert({
+   user_id:me.id,full_name:me.full_name,role:me.role,user_agent:dev.ua,
+   device_label:dev.label,platform:dev.platform,browser:dev.browser,
+   device_type:dev.deviceType,screen_size:dev.screenSize
+ });
+ await sb.from('profiles').update({last_login_at:new Date().toISOString()}).eq('id',me.id);
+ loginScreen.classList.add('hidden');app.classList.remove('hidden');
+ dailyDate.value=today();weekStart.value=today();rankMonth.value=today().slice(0,7);
+ await refreshAll();
+ if('Notification' in window && Notification.permission==='default'){try{await Notification.requestPermission()}catch(e){}}
+ await loadReminderStates();
+ setTimeout(checkDueReminders,1500)
+}
+function visible(arr){return canViewAll()?arr:arr.filter(x=>x.agent_id===me.id)}
+function visibleClients(){return canViewAll()?clients:clients.filter(x=>x.agent_id===me.id)}
+async function refreshAll(){
+ let promises=[
+  sb.from('profiles').select('*'),
+  sb.from('clients').select('*').order('updated_at',{ascending:false}),
+  sb.from('activities').select('*').order('created_at',{ascending:false}),
+  sb.from('inventory').select('*').order('updated_at',{ascending:false}),
+  sb.from('crm_notifications').select('*').order('created_at',{ascending:false}).limit(200)
+ ];
+ if(canOperateAll()) promises.push(sb.from('deletion_audit').select('*').order('deleted_at',{ascending:false}).limit(300));
+ let r=await Promise.all(promises),[p,c,a,i,n]=r;
+ profiles=p.data||[];clients=c.data||[];activities=a.data||[];inventory=i.data||[];notifications=n.data||[];
+ deletionAudit=canOperateAll()?(r[5]?.data||[]):[];
+ fillSelects();renderClients();renderFollowups();renderActivities();renderInventory();renderDashboard();renderRanking();renderUsers();renderNotifications();renderDeletionAudit();await renderLoginHistory();generateDaily();generateWeekly();
+}
+function profileName(id){return profiles.find(x=>x.id===id)?.full_name||'—'}
+function fillSelects(){
+ let agents=profiles.filter(x=>x.role==='agent');
+ let allowed=canOperateAll()?agents:profiles.filter(x=>x.id===me.id);
+ for(const id of ['agent','invAgent']){
+   $(id).innerHTML=allowed.map(x=>`<option value="${x.id}">${esc(x.full_name)}</option>`).join('')
+ }
+ for(const id of ['dailyAgent','weekAgent']){
+   let opts=canViewAll()?[{id:'ALL',full_name:'All Agents'},...agents]:profiles.filter(x=>x.id===me.id);
+   $(id).innerHTML=opts.map(x=>`<option value="${x.id}">${esc(x.full_name)}</option>`).join('');
+ }
+ activityClient.innerHTML=visible(clients).map(x=>`<option value="${x.id}">${esc(x.client_name)} — ${esc(x.project_name||'General')}</option>`).join('')
+}
+async function saveClient(){
+ if(!requireMyMobile())return;
+ if(me.role==='dpr_manager')return alert('DPR Manager has read-only operational access.');
+
+ const cc=selectedCountryCode();
+ if(!cc)return alert('Please select a country with country code from the searchable list.');
+ const national=normalizeNationalPhone(contact.value);
+ const full=buildE164(cc,national);
+
+ if(!clientName.value.trim())return alert('Client name required.');
+ if(!isValidE164(full))return alert('Please enter a valid mobile number with country code.');
+
+ const {data:dup,error:dupErr}=await sb.rpc('get_client_duplicate_history',{p_phone:full});
+ if(dupErr)return alert('Duplicate check failed: '+dupErr.message);
+ if(dup?.exists){
+   showDuplicateHistory(dup);
+   return;
+ }
+
+ let obj={
+   client_name:clientName.value.trim(),
+   contact:full,
+   phone_country_code:cc,
+   phone_national:national,
+   project_name:project.value.trim(),
+   requirement_type:leadType.value,
+   interest:interest.value,
+   status:status.value,
+   agent_id:canOperateAll()?agent.value:me.id,
+   remarks:remarks.value.trim(),
+   follow_up_date:followDate.value||new Date().toISOString().slice(0,10),
+   follow_up_time:followTime.value||null,
+   next_action:nextAction.value.trim()||'New lead follow-up'
+ };
+
+ let {error}=await sb.from('clients').insert(obj);
+ if(error){
+   if(/duplicate|unique/i.test(error.message)){
+     const {data}=await sb.rpc('get_client_duplicate_history',{p_phone:full});
+     if(data?.exists)return showDuplicateHistory(data);
+   }
+   return alert(error.message);
+ }
+
+ clientName.value='';contact.value='';project.value='';remarks.value='';nextAction.value='';
+ followDate.value='';followTime.value='';
+ await refreshAll();
+ alert('Lead saved. Assigned agent has been notified and the lead is in Follow-ups.');
+}
+async function saveActivity(){
+ if(!requireMyMobile())return;
+ if(me.role==='dpr_manager')return alert('DPR Manager has read-only operational access.');
+ let c=clients.find(x=>x.id===activityClient.value);if(!c)return alert('Select client');
+ let {error}=await sb.from('activities').insert({client_id:c.id,client_name:c.client_name,type:activityType.value,outcome:activityOutcome.value,notes:activityNotes.value.trim(),agent_id:me.id});
+ if(error)return alert(error.message);activityNotes.value='';await refreshAll()
+}
+async function saveInventory(){
+ if(!requireMyMobile())return;
+ if(me.role==='dpr_manager')return alert('DPR Manager has read-only operational access.');
+ const obj={
+   type:invType.value,
+   project_name:invProject.value.trim(),
+   location:invLocation.value.trim(),
+   size:invSize.value.trim(),
+   size_unit:invSizeUnit.value,
+   price:String(invPrice.value||'').replace(/[^\d]/g,''),
+   status:invStatus.value,
+   contact:invContact.value.trim(),
+   agent_id:canOperateAll()?invAgent.value:me.id,
+   assigned_by:me.id,
+   remarks:invRemarks.value.trim()
+ };
+ if(!obj.project_name)return alert('Project name required.');
+ if(editingInventoryId){
+   const current=inventory.find(x=>x.id===editingInventoryId);
+   const {error}=await sb.rpc('update_inventory_item',{
+     p_inventory_id:editingInventoryId,
+     p_type:obj.type,p_project_name:obj.project_name,p_location:obj.location,
+     p_size:obj.size,p_size_unit:obj.size_unit,p_price:obj.price,p_status:obj.status,p_contact:obj.contact,
+     p_agent_id:canOperateAll()?obj.agent_id:(current?.agent_id||me.id),p_remarks:obj.remarks
+   });
+   if(error)return alert('Update failed: '+error.message);
+   alert('Inventory updated successfully. Edit has been logged.');
+   cancelInventoryEdit();
+ }else{
+   const {error}=await sb.from('inventory').insert(obj);
+   if(error)return alert(error.message);
+ }
+ invProject.value='';invLocation.value='';invSize.value='';invSizeUnit.value='sqft';invPrice.value='';invPriceWords.textContent='';
+ invContact.value='';invRemarks.value='';
+ await refreshAll();
+}
+function renderClients(){
+ let order={Hot:0,Warm:1,Cold:2,'Not Interested':3},arr=visible(clients).sort((a,b)=>(order[a.interest]??9)-(order[b.interest]??9));
+ clientRows.innerHTML=arr.length?arr.map(x=>{
+   const fresh=notifications.some(n=>!n.is_read&&n.related_client_id===x.id&&['lead_assignment','lead_transfer'].includes(n.type)&&n.user_id===me.id);
+   return `<tr class="${fresh?'newLeadFlash':''}">
+    <td><b>${esc(x.client_name)}</b>${fresh?' <span class="pill warm">NEW LEAD</span>':''}<br><span class="muted">${esc(x.contact)}</span></td>
+    <td><b>${esc(x.requirement_type||'—')}</b></td>
+    <td>${esc(x.project_name||'—')}</td>
+    <td><span class="pill ${x.interest==='Hot'?'hot':x.interest==='Warm'?'warm':'cold'}">${esc(x.interest)}</span></td>
+    <td><span class="pill ${x.status==='Won'?'won':x.status==='Lost'?'lost':''}">${esc(x.status)}</span></td>
+    <td><span class="agentStrong">${esc(profileName(x.agent_id))}</span></td>
+    <td>${fmt(x.follow_up_date)} ${esc(x.follow_up_time||'')}</td>
+    <td>${esc(x.remarks||'—')}</td>
+    <td><div class="actions">
+      ${fresh?`<button class="primary" onclick='acknowledgeLead(${JSON.stringify(x.id)})'>Acknowledge</button>`:''}${activeFollowupPending(x)?`<button class="followupAddedBtn" disabled>✓ Follow-up Added</button>`:`<button class="ghost" onclick='addLeadToFollowup(${JSON.stringify(x.id)})'>Add Follow-up</button>`}
+      <button class="good" onclick='callClient(${JSON.stringify(x.id)})'>Call</button>
+      <button class="secondary" onclick='whatsAppClient(${JSON.stringify(x.id)})'>WhatsApp</button>
+      <button class="ghost" onclick='openPassLead(${JSON.stringify(x.id)})'>Pass On</button>
+      ${canOperateAll()?`<button class="danger" onclick='deleteClientItem(${JSON.stringify(x.id)})'>Delete</button>`:''}
+    </div></td>
+   </tr>`;
+ }).join(''):'<tr><td colspan="9" class="muted">No clients found.</td></tr>';
+}
+function renderFollowups(){
+ let order={Hot:0,Warm:1,Cold:2,'Not Interested':3},t=today();
+ let scoped=visible(clients).filter(x=>x.follow_up_date&&!['Won','Lost'].includes(x.status));
+ let arr=scoped.filter(x=>!x.followup_completed_at).sort((a,b)=>((order[a.interest]??9)-(order[b.interest]??9))||(a.follow_up_date.localeCompare(b.follow_up_date)));
+ let completed=scoped.filter(x=>x.followup_completed_at).sort((a,b)=>new Date(reminderStateForClient(b)?.completed_at||0)-new Date(reminderStateForClient(a)?.completed_at||0));
+ let pendingHtml=arr.length?arr.map(x=>`<div class="notice ${x.follow_up_date<t?'over':x.follow_up_date===t?'today':''}"><b>${esc(x.client_name)}</b> — ${esc(x.project_name||'General')} <span class="pill ${x.interest==='Hot'?'hot':x.interest==='Warm'?'warm':'cold'}">${esc(x.interest)}</span><br><span class="muted">${fmt(x.follow_up_date)} ${esc(x.follow_up_time||'')} • ${esc(x.next_action||'Follow-up')} • <span class="agentStrong">${esc(profileName(x.agent_id))}</span></span><div class="actions"><button class="good" onclick='callClient(${JSON.stringify(x.id)})'>Call</button><button class="secondary" onclick='whatsAppClient(${JSON.stringify(x.id)})'>WhatsApp</button><button class="ghost" onclick='snoozeReminder(${JSON.stringify(x.id)},15)'>Snooze 15m</button><button class="primary" onclick='completeReminder(${JSON.stringify(x.id)})'>Done</button></div></div>`).join(''):'<span class="muted">No pending follow-ups.</span>';
+ let completedHtml=(canOperateAll()&&completed.length)?`<h3 style="margin-top:18px">Completed Follow-ups (Management)</h3>`+completed.map(x=>{const st={completed_at:x.followup_completed_at};return `<div class="notice ok"><b>${esc(x.client_name)}</b> — ${esc(x.project_name||'General')} <span class="pill won">Completed</span><br><span class="muted">${st?.completed_at?new Date(st.completed_at).toLocaleString():'Completed'} • <span class="agentStrong">${esc(profileName(x.agent_id))}</span></span>${canOperateAll()?`<div class="actions"><button class="primary" onclick='reassignCompletedFollowup(${JSON.stringify(x.id)})'>Reassign / Re-open</button></div>`:''}</div>`}).join(''):``;
+ followupCenter.innerHTML=pendingHtml+completedHtml;
+}
+function renderActivities(){
+ activityRows.innerHTML=visible(activities).length?visible(activities).map(x=>`<tr><td>${new Date(x.created_at).toLocaleString()}</td><td>${esc(x.client_name)}</td><td>${esc(x.type)}</td><td>${esc(x.outcome)}</td><td><b>${esc(profileName(x.agent_id))}</b></td><td>${esc(x.notes||'—')}</td><td>${canOperateAll()?`<button class="danger" onclick='deleteActivityItem(${JSON.stringify(x.id)})'>Delete</button>`:'—'}</td></tr>`).join(''):'<tr><td colspan="7" class="muted">No activity logged yet.</td></tr>'
+}
+
+function inventoryPriceNumber(v){
+ return Number(String(v||'').replace(/[^\d]/g,''))||0;
+}
+function resetInventoryFilters(){
+ inventoryFilterType.value='ALL';
+ inventoryFilterSearch.value='';
+ inventoryFilterStatus.value='ALL';
+ renderInventory();
+}
+function filteredInventory(){
+ let arr=[...inventory];
+ const type=inventoryFilterType?.value||'ALL';
+ const search=(inventoryFilterSearch?.value||'').trim().toLowerCase();
+ const status=inventoryFilterStatus?.value||'ALL';
+ if(type!=='ALL')arr=arr.filter(x=>x.type===type);
+ if(status!=='ALL')arr=arr.filter(x=>x.status===status);
+ if(search)arr=arr.filter(x=>(`${x.project_name||''} ${x.location||''} ${x.remarks||''}`).toLowerCase().includes(search));
+ return arr;
+}
+function inventoryUnitLabel(u){return ({sqft:'sqft',sqyrd:'sq. yd',marla:'Marla',kanal:'Kanal',acre:'Acre'})[u]||u||'sqft'}
+function renderInventory(){
+ let all=[...inventory],arr=filteredInventory();
+ inventoryRows.innerHTML=arr.length?arr.map(x=>`<tr>
+  <td><b>${esc(x.type)}</b></td>
+  <td>${esc(x.project_name)}</td>
+  <td>${esc(x.location||'—')}</td>
+  <td>${esc(x.size||'—')} ${esc(inventoryUnitLabel(x.size_unit))}</td>
+  <td>${displayInventoryPrice(x.price)}</td>
+  <td><span class="pill ${x.status==='Available'?'won':x.status==='Sold'?'lost':''}">${esc(x.status)}</span></td>
+  <td><b>${esc(profileName(x.agent_id))}</b></td>
+  <td><span class="agentStrong">${esc(profileName(x.assigned_by))}</span></td>
+  <td>${esc(x.contact||'—')}</td>
+  <td><div class="actions">
+   <button class="good" onclick='callInventory(${JSON.stringify(x.id)})'>Call</button>
+   <button class="secondary" onclick='whatsAppInventory(${JSON.stringify(x.id)})'>WhatsApp</button>
+   <button class="primary" onclick='editInventory(${JSON.stringify(x.id)})'>Edit</button>
+   <button class="danger" onclick='deleteInventoryAny(${JSON.stringify(x.id)})'>Delete</button>
+  </div></td>
+ </tr>`).join(''):'<tr><td colspan="10" class="muted">No inventory matches these filters.</td></tr>';
+
+ inventorySummary.innerHTML=`<div class="mini"><span class="muted">Total</span><b>${all.length}</b></div>
+ <div class="mini"><span class="muted">Available</span><b>${all.filter(x=>x.status==='Available').length}</b></div>
+ <div class="mini"><span class="muted">Reserved</span><b>${all.filter(x=>x.status==='Reserved').length}</b></div>
+ <div class="mini"><span class="muted">Sold</span><b>${all.filter(x=>x.status==='Sold').length}</b></div>`;
+ inventoryFilteredCount.textContent=`Showing ${arr.length} of ${all.length} inventory items`;
+}
+function metrics(agentId='ALL',start=null,end=null){
+ let c=clients.filter(x=>canOperateAll()?(agentId==='ALL'||x.agent_id===agentId):x.agent_id===me.id);
+ let a=activities.filter(x=>canOperateAll()?(agentId==='ALL'||x.agent_id===agentId):x.agent_id===me.id);
+ if(start&&end){c=c.filter(x=>x.updated_at.slice(0,10)>=start&&x.updated_at.slice(0,10)<=end);a=a.filter(x=>x.created_at.slice(0,10)>=start&&x.created_at.slice(0,10)<=end)}
+ let won=c.filter(x=>x.status==='Won').length,lost=c.filter(x=>x.status==='Lost').length,closed=won+lost,conversion=closed?Math.round(won/closed*100):0;
+ return {c,a,won,lost,conversion,hot:c.filter(x=>x.interest==='Hot').length,calls:a.filter(x=>x.type==='Call').length,wa:a.filter(x=>x.type==='WhatsApp').length,meet:a.filter(x=>['Meeting','Site Visit'].includes(x.type)).length}
+}
+
+function activeFollowupPending(c){
+ if(!c?.follow_up_date||['Won','Lost'].includes(c.status))return false;
+ return !c.followup_completed_at;
+}
+function todayPerformance(agentId=null,dateStr=null){
+ const d=dateStr||today(), id=agentId||me?.id;
+ let c=clients.filter(x=>(id==='ALL'||x.agent_id===id)&&x.updated_at?.slice(0,10)===d);
+ let a=activities.filter(x=>(id==='ALL'||x.agent_id===id)&&x.created_at?.slice(0,10)===d);
+ let scoped=clients.filter(x=>(id==='ALL'||x.agent_id===id));
+ let due=scoped.filter(x=>x.follow_up_date===d&&activeFollowupPending(x));
+ let overdue=scoped.filter(x=>x.follow_up_date&&x.follow_up_date<d&&activeFollowupPending(x));
+ let completed=scoped.filter(x=>x.followup_completed_at&&x.followup_completed_at.slice(0,10)===d);
+ const calls=a.filter(x=>x.type==='Call').length, wa=a.filter(x=>x.type==='WhatsApp').length;
+ const visits=a.filter(x=>['Meeting','Site Visit'].includes(x.type)).length;
+ const payments=a.filter(x=>/payment/i.test((x.type||'')+' '+(x.outcome||'')+' '+(x.notes||''))).length;
+ const won=c.filter(x=>x.status==='Won').length;
+ let score=Math.round(Math.min(22,calls*3)+Math.min(14,wa*2)+Math.min(22,visits*8)+Math.min(18,completed.length*4)+Math.min(18,won*18)+Math.min(10,payments*5)+Math.min(12,c.length*2)-Math.min(35,overdue.length*7));
+ score=Math.max(0,Math.min(100,score));
+ let grade='Low',cls='low';
+ if(score>=90){grade='Great';cls='great'}else if(score>=78){grade='Excellent';cls='excellent'}else if(score>=64){grade='High';cls='high'}else if(score>=48){grade='Average';cls='average'}else if(score>=28){grade='Moderate';cls='average'}
+ return {score,grade,cls,c,a,calls,wa,visits,payments,won,due,overdue,completed};
+}
+function performanceNarrative(p){
+ if(p.grade==='Great')return 'Outstanding day — strong activity, follow-up discipline and conversion momentum.';
+ if(p.grade==='Excellent')return 'Excellent performance — activity and client handling are well above target.';
+ if(p.grade==='High')return 'High performance — good client movement with healthy follow-up execution.';
+ if(p.grade==='Average')return 'Average performance — acceptable activity, but more calls, visits or closures can improve the day.';
+ if(p.grade==='Moderate')return 'Moderate performance — increase client contacts and clear pending follow-ups.';
+ return 'Low performance — prioritize overdue follow-ups, calls and meaningful client actions.';
+}
+function renderDashboard(){
+ let t=today(),arr=visible(clients),a=visible(activities),m=t.slice(0,7),ma=a.filter(x=>x.created_at.slice(0,7)===m);
+ let pending=arr.filter(activeFollowupPending);
+ let hot=arr.filter(x=>x.interest==='Hot').length,won=arr.filter(x=>x.status==='Won').length,
+ over=pending.filter(x=>x.follow_up_date<t).length,todayDue=pending.filter(x=>x.follow_up_date===t).length,
+ calls=ma.filter(x=>x.type==='Call').length,wa=ma.filter(x=>x.type==='WhatsApp').length,meet=ma.filter(x=>['Meeting','Site Visit'].includes(x.type)).length,
+ closed=arr.filter(x=>['Won','Lost'].includes(x.status)).length,conv=closed?Math.round(won/closed*100):0;
+ kClients.textContent=arr.length;kHot.textContent=hot;kToday.textContent=todayDue;kOver.textContent=over;kWon.textContent=won;kCalls.textContent=calls;
+ const perf=todayPerformance(canViewAll()?'ALL':me.id,t);
+ dailyPerformanceBanner.className=`performanceBanner performance-${perf.cls}`;
+ dailyPerformanceBanner.innerHTML=`<div class="performanceTitle">${canViewAll()?'Team':'My'} Today Performance</div><div class="performanceGrade">${perf.grade} • ${perf.score}/100</div><div class="performanceMeta">${performanceNarrative(perf)} &nbsp; Calls ${perf.calls} • WhatsApp ${perf.wa} • Meetings/Visits ${perf.visits} • Completed Follow-ups ${perf.completed.length}</div>`;
+ const outstanding=over+todayDue;
+ dashboardFollowupAlert.className=outstanding?'followupRedAlert':'followupClear';
+ dashboardFollowupAlert.innerHTML=outstanding?`⚠ FOLLOW-UP ALERT: <b>${outstanding}</b> pending — ${over} overdue, ${todayDue} due today. Clear these before they are missed.`:`✓ Follow-ups clear for today — no pending due/overdue follow-ups.`;
+ let score=Math.max(0,Math.min(100,Math.round(Math.min(30,calls*1.2+wa*.8)+Math.min(20,meet*5)+Math.min(25,conv*.25)+Math.min(15,hot*3)+10-Math.min(30,over*6))));
+ snapshot.innerHTML=`<div class="score">${score}/100</div><div class="bar"><span style="width:${score}%"></span></div><div class="miniGrid"><div class="mini"><span class="muted">Calls</span><b>${calls}</b></div><div class="mini"><span class="muted">WhatsApp</span><b>${wa}</b></div><div class="mini"><span class="muted">Meet/Visit</span><b>${meet}</b></div><div class="mini"><span class="muted">Conversion</span><b>${conv}%</b></div></div><p class="muted">Based on actual cloud activity.</p>`;
+ let active=arr.filter(x=>!['Won','Lost'].includes(x.status)).length;
+ overallSummary.innerHTML=`<p><b>${canViewAll()?'Overall Team':'My'} Impact:</b> ${perf.grade}</p><p>Active Pipeline: <b>${active}</b> • Hot: <b>${hot}</b> • Won: <b>${won}</b> • Pending Follow-ups: <b>${outstanding}</b> • Conversion: <b>${conv}%</b></p>`;
+ let order={Hot:0,Warm:1,Cold:2,'Not Interested':3};
+ let p=pending.filter(x=>x.follow_up_date<=t).sort((a,b)=>((order[a.interest]??9)-(order[b.interest]??9))||(a.follow_up_date.localeCompare(b.follow_up_date))).slice(0,8);
+ priority.innerHTML=p.length?p.map(x=>`<div class="notice ${x.follow_up_date<t?'over':'today'}"><b>${esc(x.client_name)}</b> — ${esc(x.project_name||'General')} <span class="pill ${x.interest==='Hot'?'hot':x.interest==='Warm'?'warm':'cold'}">${esc(x.interest)}</span><br><span class="muted">${fmt(x.follow_up_date)} ${esc(x.follow_up_time||'')} • ${esc(x.next_action||'Follow-up')} • <span class="agentStrong">${esc(profileName(x.agent_id))}</span></span><div class="actions"><button class="good" onclick='callClient(${JSON.stringify(x.id)})'>Call</button><button class="secondary" onclick='whatsAppClient(${JSON.stringify(x.id)})'>WhatsApp</button><button class="ghost" onclick='snoozeReminder(${JSON.stringify(x.id)},15)'>Snooze 15m</button><button class="primary" onclick='completeReminder(${JSON.stringify(x.id)})'>Done</button></div></div>`).join(''):'<span class="muted">No urgent follow-ups.</span>';
+}
+function generateDaily(){
+ let d=dailyDate.value||today(),ag=canViewAll()?dailyAgent.value:me.id;
+ let c=clients.filter(x=>(ag==='ALL'||x.agent_id===ag)&&x.updated_at.slice(0,10)===d&&(canOperateAll()||x.agent_id===me.id));
+ let a=activities.filter(x=>(ag==='ALL'||x.agent_id===ag)&&x.created_at.slice(0,10)===d&&(canOperateAll()||x.agent_id===me.id));
+ let due=clients.filter(x=>(ag==='ALL'||x.agent_id===ag)&&x.follow_up_date===d&&(canOperateAll()||x.agent_id===me.id)&&activeFollowupPending(x));
+ let overdue=clients.filter(x=>(ag==='ALL'||x.agent_id===ag)&&x.follow_up_date&&x.follow_up_date<d&&(canOperateAll()||x.agent_id===me.id)&&activeFollowupPending(x));
+ let name=ag==='ALL'?'All Agents':profileName(ag),perf=todayPerformance(ag,d);
+ dailyReport.textContent=`CDB Properties
+DAILY PROGRESS REPORT
+Prepared by: ${name}
+Date: ${fmt(d)}
+
+DAY PERFORMANCE: ${perf.grade.toUpperCase()} (${perf.score}/100)
+${performanceNarrative(perf)}
+
+SUMMARY
+• Client updates: ${c.length}
+• Activities logged: ${a.length}
+• Calls: ${perf.calls}
+• WhatsApp: ${perf.wa}
+• Hot prospects: ${c.filter(x=>x.interest==='Hot').length}
+• Meetings/Site Visits: ${perf.visits}
+• Won: ${c.filter(x=>x.status==='Won').length}
+• Completed follow-ups: ${perf.completed.length}
+• Follow-ups due/pending: ${due.length}
+• Overdue follow-ups: ${overdue.length}${(due.length+overdue.length)?'  ⚠ ATTENTION REQUIRED':''}
+
+CLIENT PROGRESS
+${c.length?c.map((x,i)=>`${i+1}. ${x.client_name} | ${x.requirement_type||'Property'} | ${x.project_name||'General'} | ${x.interest} | ${x.status}
+   ${x.remarks||'No remarks.'}`).join('\n'):'No client updates recorded.'}
+
+FOLLOW-UP PRIORITIES
+${due.length?due.map((x,i)=>`${i+1}. ${x.client_name} — ${x.next_action||'Follow-up'} ${x.follow_up_time||''}`).join('\n'):'No pending follow-ups due for this date.'}
+${overdue.length?`
+OVERDUE ALERT
+${overdue.map((x,i)=>`${i+1}. ${x.client_name} — overdue since ${fmt(x.follow_up_date)} — ${x.next_action||'Follow-up'}`).join('\n')}`:''}
+
+MANAGEMENT IMPACT
+${performanceNarrative(perf)}${overdue.length?' Overdue follow-ups should be cleared immediately.':''}
+
+${dailyExtra.value.trim()?`ADDITIONAL NOTES
+${dailyExtra.value.trim()}`:''}`
+}
+function generateWeekly(){
+ let s=weekStart.value||today(),sd=new Date(s+'T00:00:00'),ed=new Date(sd);ed.setDate(ed.getDate()+6);let e=ed.toISOString().slice(0,10),ag=canViewAll()?weekAgent.value:me.id;
+ let m=metrics(ag,s,e),name=ag==='ALL'?'All Agents':profileName(ag);
+ let score=Math.max(0,Math.min(100,Math.round(m.a.length*2+m.hot*5+m.meet*8+m.won*25)));
+ weeklyReport.textContent=`CDB Properties
+WEEKLY PERFORMANCE REPORT
+Agent: **${name}**
+Week: ${fmt(s)} to ${fmt(e)}
+
+PERFORMANCE
+• Client updates: ${m.c.length}
+• Activities: ${m.a.length}
+• Calls: ${m.calls}
+• WhatsApp: ${m.wa}
+• Meetings/Site Visits: ${m.meet}
+• Hot prospects: ${m.hot}
+• Won: ${m.won}
+• Conversion: ${m.conversion}%
+• Score: ${score}/100`
+}
+function renderRanking(){
+ let month=rankMonth.value||today().slice(0,7);
+ let us=canViewAll()?profiles.filter(x=>x.role==='agent'):profiles.filter(x=>x.id===me.id);
+ let rows=us.map(u=>{let c=clients.filter(x=>x.agent_id===u.id&&x.updated_at.slice(0,7)===month),a=activities.filter(x=>x.agent_id===u.id&&x.created_at.slice(0,7)===month),won=c.filter(x=>x.status==='Won').length,hot=c.filter(x=>x.interest==='Hot').length,meet=a.filter(x=>['Meeting','Site Visit'].includes(x.type)).length,score=a.length*2+hot*5+meet*8+won*25;return{u,c,a,won,hot,score}}).sort((a,b)=>b.score-a.score);
+ rankingTable.innerHTML=rows.length?`<div style="overflow:auto"><table><thead><tr><th>${canViewAll()?'Rank':'Performance'}</th><th>Agent</th><th>Client Updates</th><th>Activities</th><th>Hot</th><th>Won</th><th>Score</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td><b>${canViewAll()?'#'+(i+1):'My Result'}</b></td><td><b>${esc(r.u.full_name)}</b></td><td>${r.c.length}</td><td>${r.a.length}</td><td>${r.hot}</td><td>${r.won}</td><td><b>${r.score}</b></td></tr>`).join('')}</tbody></table></div>`:'<span class="muted">No data.</span>'
+}
+async function renderLoginHistory(){
+ if(!isSuperManager())return;
+ let {data}=await sb.from('login_history').select('*').order('login_at',{ascending:false}).limit(200);
+ loginRows.innerHTML=(data||[]).map(x=>`<tr>
+   <td><b>${esc(x.full_name)}</b></td>
+   <td>${esc(roleLabel(x.role))}</td>
+   <td>${new Date(x.login_at).toLocaleString()}</td>
+   <td><b>${esc(x.device_label||'Unknown device')}</b><br><span class="muted">${esc(x.platform||'')} ${x.screen_size?('• '+esc(x.screen_size)):''}</span></td>
+ </tr>`).join('')
+}
+
+
+
+
+function selectedCountryCode(){
+ const raw=(clientCountrySearch?.value||'').trim();
+ const m=raw.match(/\(\+(\d{1,4})\)\s*$/);
+ if(m)return '+'+m[1];
+ if(/^\+\d{1,4}$/.test(raw))return raw;
+ return null;
+}
+
+function formatIndianNumber(n){
+ n=Math.floor(Number(n)||0);
+ if(n===0)return '0 rupees';
+ const parts=[];
+ const crore=Math.floor(n/10000000); n%=10000000;
+ const lac=Math.floor(n/100000); n%=100000;
+ const thousand=Math.floor(n/1000); n%=1000;
+ const hundred=Math.floor(n/100); n%=100;
+ if(crore)parts.push(`${crore} crore${crore!==1?'s':''}`);
+ if(lac)parts.push(`${lac} lac${lac!==1?'s':''}`);
+ if(thousand)parts.push(`${thousand} thousand`);
+ if(hundred)parts.push(`${hundred} hundred`);
+ if(n)parts.push(`${n}`);
+ return parts.join(' ')+' rupees';
+}
+function updatePriceWords(){
+ const n=Number(String(invPrice.value||'').replace(/[^\d]/g,''));
+ invPriceWords.textContent=n?`${n.toLocaleString('en-PK')} = ${formatIndianNumber(n)}`:'';
+}
+
+function normalizeNationalPhone(v){
+ let d=(v||'').replace(/\D/g,'');
+ while(d.startsWith('0'))d=d.slice(1);
+ return d;
+}
+function buildE164(code,national){
+ return (code||'')+normalizeNationalPhone(national);
+}
+function isValidE164(v){
+ return /^\+[1-9]\d{7,14}$/.test(v||'');
+}
+
+function cleanPhone(p){
+ let x=(p||'').replace(/\D/g,'');
+ if(x.startsWith('0'))x='92'+x.slice(1);
+ return x;
+}
+async function logQuickActivity(client,type){
+ try{
+  await sb.from('activities').insert({
+    client_id:client.id,client_name:client.client_name,type,
+    outcome:'Initiated',notes:'Opened from CRM quick action.',agent_id:me.id
+  });
+ }catch(e){}
+}
+async function callClient(id){
+ const c=clients.find(x=>x.id===id);if(!c)return;
+ await logQuickActivity(c,'Call');
+ location.href='tel:'+c.contact;
+}
+async function whatsAppClient(id){
+ const c=clients.find(x=>x.id===id);if(!c)return;
+ await logQuickActivity(c,'WhatsApp');
+ const msg=`Assalam-o-Alaikum ${c.client_name}, this is ${me.full_name} from CDB Properties. Following up regarding ${c.project_name||'your property requirement'}.`;
+ window.open('https://wa.me/'+cleanPhone(c.contact)+'?text='+encodeURIComponent(msg),'_blank');
+}
+function validMobile(v){
+ const digits=(v||'').replace(/\D/g,'');
+ return digits.length>=10 && digits.length<=15;
+}
+function requireMyMobile(){
+ if(validMobile(me?.mobile||''))return true;
+ alert('Mobile number is mandatory. Please add it from My Profile first.');
+ return false;
+}
+async function saveMyProfile(){
+ const nm=myDisplayName.value.trim();
+ const mobile=myMobile.value.trim();
+ if(!nm)return alert('Name required');
+ if(!validMobile(mobile))return alert('Valid mobile number is mandatory.');
+ const {error}=await sb.from('profiles').update({full_name:nm,mobile}).eq('id',me.id);
+ if(error)return alert(error.message);
+ me.full_name=nm;me.mobile=mobile;
+ loggedName.textContent=me.role==='manager'?'CDB CRM':nm;
+ await sb.auth.updateUser({data:{full_name:nm,mobile}});
+ alert('Profile updated successfully.');
+ await refreshAll();
+}
+async function changeMyPassword(){
+ const p1=myNewPassword.value,p2=myConfirmPassword.value;
+ if(p1.length<6)return alert('Password must be at least 6 characters.');
+ if(p1!==p2)return alert('Passwords do not match.');
+ const {error}=await sb.auth.updateUser({password:p1});
+ if(error)return alert(error.message);
+ myNewPassword.value='';myConfirmPassword.value='';
+ alert('Password changed successfully.');
+}
+function copyReport(id){
+ const t=$(id).innerText;
+ navigator.clipboard.writeText(t).then(()=>alert('Report copied.'));
+}
+function shareReportWhatsApp(id){
+ const t=$(id).innerText;
+ window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');
+}
+
+let reminderStates={};
+let reminderStateRows=[];
+let activeReminderModal=null;
+
+function reminderStateForClient(c){
+ const rows=reminderStateRows.filter(x=>x.client_id===c.id);
+ let st=null;
+ if(rows.length){
+   const assigned=rows.find(x=>x.user_id===c.agent_id);
+   st=assigned || [...rows].sort((a,b)=>new Date(b.updated_at||b.created_at)-new Date(a.updated_at||a.created_at))[0];
+ }
+ if(c?.followup_completed_at){
+   return {...(st||{}),client_id:c.id,user_id:c.agent_id,completed_at:c.followup_completed_at};
+ }
+ return st;
+}
+
+async function loadReminderStates(){
+ let q=sb.from('followup_reminder_state').select('*');
+ if(!canOperateAll())q=q.eq('user_id',me.id);
+ const {data}=await q;
+ reminderStateRows=data||[];
+ reminderStates={};
+ for(const c of clients||[]){
+   const st=reminderStateForClient(c);
+   if(st)reminderStates[c.id]=st;
+ }
+}
+function dueDateTime(c){
+ if(!c.follow_up_date)return null;
+ const tm=c.follow_up_time||'09:00';
+ return new Date(`${c.follow_up_date}T${tm}:00`);
+}
+async function snoozeReminder(clientId,minutes=15){
+ const c=clients.find(x=>x.id===clientId);
+ const ownerId=(canOperateAll()&&c?.agent_id)?c.agent_id:me.id;
+ const until=new Date(Date.now()+minutes*60000).toISOString();
+ const {error}=await sb.from('followup_reminder_state').upsert({
+   user_id:ownerId,client_id:clientId,snoozed_until:until,completed_at:null,last_prompted_at:new Date().toISOString()
+ },{onConflict:'user_id,client_id'});
+ if(error)return alert('Unable to snooze: '+error.message);
+ await loadReminderStates();
+ closeReminderModal();
+ await refreshAll();
+}
+async function completeReminder(clientId){
+ const c=clients.find(x=>x.id===clientId);
+ if(!c)return alert('Follow-up not found.');
+ if(c.followup_completed_at){
+   closeReminderModal();
+   await refreshAll();
+   return;
+ }
+ const {error}=await sb.rpc('complete_client_followup',{p_client_id:clientId});
+ if(error)return alert('Unable to complete follow-up: '+error.message);
+ closeReminderModal();
+ await refreshAll();
+}
+async function reassignCompletedFollowup(clientId){
+ if(!canOperateAll())return alert('Only Manager or CRM Manager can reassign completed follow-ups.');
+ const availableAgents=profiles.filter(p=>p.role==='agent'&&p.is_active!==false);
+ const list=availableAgents.map((a,i)=>`${i+1}. ${a.full_name}`).join('\n');
+ if(!list)return alert('No active agents available.');
+ const pick=prompt('Reassign / reopen this follow-up to which agent?\n\n'+list+'\n\nEnter agent number:');
+ if(!pick)return;
+ const target=availableAgents[Number(pick)-1];
+ if(!target)return alert('Invalid agent number.');
+ const {error}=await sb.rpc('reopen_client_followup',{p_client_id:clientId,p_to_agent_id:target.id});
+ if(error)return alert('Reassign failed: '+error.message);
+ await refreshAll();
+ alert('Follow-up reopened and reassigned to '+target.full_name+'.');
+}
+function closeReminderModal(){
+ if(activeReminderModal){activeReminderModal.remove();activeReminderModal=null}
+}
+async function showReminder(c){
+ if(activeReminderModal)return;
+ const overlay=document.createElement('div');
+ overlay.style.cssText='position:fixed;inset:0;background:#0009;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px';
+ overlay.innerHTML=`<div class="card" style="max-width:520px;width:100%;border:2px solid var(--gold)">
+   <h2>Follow-up Reminder</h2>
+   <p><b>${esc(c.client_name)}</b> — ${esc(c.project_name||'General Inquiry')}</p>
+   <p class="muted">${esc(c.contact)} • ${fmt(c.follow_up_date)} ${esc(c.follow_up_time||'')}</p>
+   <p>${esc(c.next_action||'Follow-up required')}</p>
+   <div class="actions">
+    <button class="good" id="rCall">Call</button>
+    <button class="secondary" id="rWa">WhatsApp</button>
+    <button class="ghost" id="rSnooze">Snooze 15m</button>
+    <button class="primary" id="rDone">Done</button>
+   </div>
+ </div>`;
+ document.body.appendChild(overlay);activeReminderModal=overlay;
+ overlay.querySelector('#rCall').onclick=()=>callClient(c.id);
+ overlay.querySelector('#rWa').onclick=()=>whatsAppClient(c.id);
+ overlay.querySelector('#rSnooze').onclick=()=>snoozeReminder(c.id,15);
+ overlay.querySelector('#rDone').onclick=()=>completeReminder(c.id);
+
+ if('Notification' in window && Notification.permission==='granted'){
+   new Notification('CDB Follow-up Reminder',{body:`${c.client_name} — ${c.project_name||''} — ${c.next_action||'Follow-up'}`});
+ }
+ await sb.from('followup_reminder_state').upsert({
+   user_id:me.id,client_id:c.id,last_prompted_at:new Date().toISOString()
+ },{onConflict:'user_id,client_id'});
+}
+async function checkDueReminders(){
+ if(!me)return;
+ const now=new Date();
+ const scoped=visible(clients).filter(c=>c.agent_id===me.id || canOperateAll());
+ for(const c of scoped){
+   if(['Won','Lost'].includes(c.status))continue;
+   const dt=dueDateTime(c);if(!dt||dt>now)continue;
+   if(c.followup_completed_at)continue;
+   const st=reminderStateForClient(c);
+   if(st?.snoozed_until && new Date(st.snoozed_until)>now)continue;
+   if(st?.last_prompted_at && (now-new Date(st.last_prompted_at))<5*60000)continue;
+   await showReminder(c);break;
+ }
+}
+
+
+
+
+let duplicateModal=null;
+
+function showDuplicateHistory(d){
+ if(duplicateModal)duplicateModal.remove();
+ const c=d.client||{}, ag=d.assigned_agent||{};
+ const acts=d.activities||[], transfers=d.transfers||[], follows=d.followups||[];
+
+ const overlay=document.createElement('div');
+ overlay.style.cssText='position:fixed;inset:0;background:#000b;z-index:10020;display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto';
+ overlay.innerHTML=`<div class="card" style="max-width:760px;width:100%;max-height:92vh;overflow:auto;border:2px solid #efbe5b">
+   <h2>Duplicate Number — Lead Not Added</h2>
+   <div class="notice today">
+    <b>${esc(c.client_name||'Existing Client')}</b> • ${esc(d.normalized_phone||c.contact||'')}<br>
+    <span class="muted">Assigned to: <b>${esc(ag.name||profileName(c.agent_id)||'Unknown')}</b> • First added: ${c.created_at?new Date(c.created_at).toLocaleString():'Unknown'}</span><br>
+    <span class="muted">${esc(c.requirement_type||'Property')} • ${esc(c.project_name||'General')} • ${esc(c.interest||'')} • ${esc(c.status||'')}</span>
+   </div>
+
+   <div class="dupSection"><h3>Current Notes / Follow-up</h3>
+    <p>${esc(c.remarks||'No remarks')}</p>
+    <p class="muted">${c.follow_up_date?fmt(c.follow_up_date):'No follow-up date'} ${esc(c.follow_up_time||'')} • ${esc(c.next_action||'')}</p>
+   </div>
+
+   <div class="dupSection"><h3>Activity History (${acts.length})</h3>
+    ${acts.length?acts.map(a=>`<div class="historyItem"><b>${esc(a.type||'Activity')}</b> • ${a.created_at?new Date(a.created_at).toLocaleString():''}<br><span class="muted">${esc(a.agent_name||'')} • ${esc(a.outcome||'')}</span><br>${esc(a.notes||'')}</div>`).join(''):'<span class="muted">No activity history.</span>'}
+   </div>
+
+   <div class="dupSection"><h3>Lead Transfer History (${transfers.length})</h3>
+    ${transfers.length?transfers.map(t=>`<div class="historyItem"><b>${esc(t.from_agent_name||'Agent')} → ${esc(t.to_agent_name||'Agent')}</b> • ${t.created_at?new Date(t.created_at).toLocaleString():''}<br><span class="muted">Transferred by ${esc(t.transferred_by_name||'')} ${t.notes?'• '+esc(t.notes):''}</span></div>`).join(''):'<span class="muted">No transfer history.</span>'}
+   </div>
+
+   <div class="dupSection"><h3>Follow-up History (${follows.length})</h3>
+    ${follows.length?follows.map(f=>`<div class="historyItem"><b>${esc(f.user_name||'Agent')}</b> • ${f.completed_at?'Completed '+new Date(f.completed_at).toLocaleString():'Pending / Active'}${f.snoozed_until?' • Snoozed until '+new Date(f.snoozed_until).toLocaleString():''}</div>`).join(''):'<span class="muted">No follow-up state history.</span>'}
+   </div>
+
+   <div class="actions" style="position:sticky;bottom:0;background:#0d1b2d;padding-top:12px">
+    ${canOperateAll()?`<button class="primary" id="dupReassign">Reassign Existing Lead</button>`:''}
+    <button class="secondary" id="dupCall">Call</button>
+    <button class="good" id="dupWa">WhatsApp</button>
+    <button class="ghost" id="dupClose">Close</button>
+   </div>
+ </div>`;
+ document.body.appendChild(overlay);duplicateModal=overlay;
+
+ overlay.querySelector('#dupClose').onclick=()=>{overlay.remove();duplicateModal=null};
+ overlay.querySelector('#dupCall').onclick=()=>location.href='tel:'+(c.contact||d.normalized_phone);
+ overlay.querySelector('#dupWa').onclick=()=>window.open('https://wa.me/'+cleanPhone(c.contact||d.normalized_phone),'_blank');
+ const rr=overlay.querySelector('#dupReassign');
+ if(rr)rr.onclick=()=>{overlay.remove();duplicateModal=null;reassignExistingLead(c.id)};
+}
+
+async function reassignExistingLead(clientId){
+ if(!canOperateAll())return;
+ const availableAgents=profiles.filter(p=>p.role==='agent');
+ if(!availableAgents.length)return alert('No agents available.');
+ const list=availableAgents.map((a,i)=>`${i+1}. ${a.full_name}`).join('\n');
+ const pick=prompt('Reassign existing duplicate lead to which agent?\n\n'+list+'\n\nEnter agent number:');
+ if(!pick)return;
+ const target=availableAgents[Number(pick)-1];
+ if(!target)return alert('Invalid agent number.');
+ const c=clients.find(x=>x.id===clientId);
+ if(!c)return alert('Lead not loaded. Refresh CRM and try again.');
+ const notes=prompt('Reassignment notes (optional):','Duplicate number reviewed and reassigned by management.')||'';
+ const {error}=await sb.rpc('pass_lead',{p_client_id:clientId,p_to_agent_id:target.id,p_notes:notes});
+ if(error)return alert('Reassign failed: '+error.message);
+ await refreshAll();
+ alert('Existing lead reassigned to '+target.full_name+'.');
+}
+
+
+async function addLeadToFollowup(clientId){
+ const c=clients.find(x=>x.id===clientId);if(!c)return;
+ const d=prompt('Follow-up date (YYYY-MM-DD):',c.follow_up_date||new Date().toISOString().slice(0,10));
+ if(!d)return;
+ const tm=prompt('Follow-up time (HH:MM, optional):',c.follow_up_time?.slice(0,5)||'');
+ const choices=['Call','WhatsApp','Site Visit','Meeting','Send Details','Negotiation','Payment Follow-up','Payment Collected','Token / Booking','Document Collection','Revisit','Follow-up Required'];
+ const menu=choices.map((x,i)=>`${i+1}. ${x}`).join('\n');
+ const selected=prompt('Next action — enter number:\n\n'+menu,'1');
+ if(selected===null)return;
+ const act=choices[Math.max(0,Number(selected)-1)]||'Follow-up Required';
+ const {error}=await sb.rpc('add_client_to_followup',{p_client_id:clientId,p_date:d,p_time:tm||null,p_action:act});
+ if(error)return alert('Could not add follow-up: '+error.message);
+ await loadReminderStates();
+ await refreshAll();
+ alert('Follow-up added successfully.');
+}
+
+async function acknowledgeLead(clientId){
+ const ids=notifications.filter(n=>!n.is_read&&n.related_client_id===clientId&&['lead_assignment','lead_transfer'].includes(n.type)).map(n=>n.id);
+ if(ids.length)await sb.from('crm_notifications').update({is_read:true}).in('id',ids);
+ await refreshNotificationsOnly();
+ renderClients();
+}
+
+async function deleteInventoryItem(id){
+ if(!canOperateAll())return alert('Only Manager or CRM Manager can delete inventory.');
+ const x=inventory.find(i=>i.id===id);if(!x)return;
+ if(!confirm(`Delete ${x.type} - ${x.project_name}? This action will be audited.`))return;
+ const {error}=await sb.rpc('delete_inventory_item',{p_inventory_id:id});
+ if(error)return alert('Delete failed: '+error.message);
+ alert(`Deleted by ${me.full_name}. Audit entry saved.`);
+ await refreshAll();
+}
+async function deleteClientItem(id){
+ if(!canOperateAll())return alert('Only Manager or CRM Manager can delete client information.');
+ const x=clients.find(i=>i.id===id);if(!x)return;
+ if(!confirm(`Delete client ${x.client_name}? Related activities/follow-up data may also be removed. This action will be audited.`))return;
+ const {error}=await sb.rpc('delete_client_item',{p_client_id:id});
+ if(error)return alert('Delete failed: '+error.message);
+ alert(`Deleted by ${me.full_name}. Audit entry saved.`);
+ await refreshAll();
+}
+async function deleteActivityItem(id){
+ if(!canOperateAll())return alert('Only Manager or CRM Manager can delete activity information.');
+ const x=activities.find(i=>i.id===id);if(!x)return;
+ if(!confirm(`Delete this ${x.type} activity for ${x.client_name||'client'}? This action will be audited.`))return;
+ const {error}=await sb.rpc('delete_activity_item',{p_activity_id:id});
+ if(error)return alert('Delete failed: '+error.message);
+ alert(`Deleted by ${me.full_name}. Audit entry saved.`);
+ await refreshAll();
+}
+function renderDeletionAudit(){
+ if(!canOperateAll()){
+   if(auditNav)auditNav.classList.add('hidden');
+   return;
+ }
+ if(auditNav)auditNav.classList.remove('hidden');
+ auditRows.innerHTML=deletionAudit.length?deletionAudit.map(x=>`<tr>
+   <td>${new Date(x.deleted_at).toLocaleString()}</td>
+   <td><b>${esc(x.deleted_by_name)}</b></td>
+   <td><span class="pill">${esc(x.entity_type)}</span></td>
+   <td>${esc(x.entity_label||'—')}</td>
+ </tr>`).join(''):'<tr><td colspan="4" class="muted">No deletions recorded.</td></tr>';
+}
+
+
+function editInventory(id){
+ const x=inventory.find(i=>i.id===id);if(!x)return;
+ editingInventoryId=id;
+ inventoryFormTitle.textContent='Edit Inventory';
+ inventoryEditNotice.classList.remove('hidden');
+ saveInventoryBtn.textContent='Update Inventory';
+ cancelInventoryEditBtn.classList.remove('hidden');
+ invType.value=x.type||'Apartment';
+ invProject.value=x.project_name||'';
+ invLocation.value=x.location||'';
+ invSize.value=x.size||'';
+ invSizeUnit.value=x.size_unit||'sqft';
+ invPrice.value=(x.price||'').replace(/[^\d]/g,'');
+ invStatus.value=x.status||'Available';
+ invContact.value=x.contact||'';
+ invRemarks.value=x.remarks||'';
+ if(canOperateAll()&&x.agent_id)invAgent.value=x.agent_id;
+ updatePriceWords();
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function cancelInventoryEdit(){
+ editingInventoryId=null;
+ inventoryFormTitle.textContent='Add Inventory';
+ inventoryEditNotice.classList.add('hidden');
+ saveInventoryBtn.textContent='Save Inventory';
+ cancelInventoryEditBtn.classList.add('hidden');
+}
+async function deleteInventoryAny(id){
+ const x=inventory.find(i=>i.id===id);if(!x)return;
+ if(!confirm(`Delete ${x.type} - ${x.project_name}? Deleted-by username will be logged.`))return;
+ const {error}=await sb.rpc('delete_inventory_item_any',{p_inventory_id:id});
+ if(error)return alert('Delete failed: '+error.message);
+ alert(`Inventory deleted by ${me.full_name}.`);
+ await refreshAll();
+}
+function displayInventoryPrice(v){
+ const n=Number(String(v||'').replace(/[^\d]/g,''));
+ return n?`${n.toLocaleString('en-PK')}<br><span class="muted">${formatIndianNumber(n)}</span>`:esc(v||'—');
+}
+
+function callInventory(id){
+ const x=inventory.find(i=>i.id===id);if(!x?.contact)return alert('No contact saved for this inventory.');
+ location.href='tel:'+x.contact;
+}
+function whatsAppInventory(id){
+ const x=inventory.find(i=>i.id===id);if(!x?.contact)return alert('No contact saved for this inventory.');
+ const msg=`Assalam-o-Alaikum, contacting regarding ${x.type||'property'} in ${x.project_name||'CDB Properties'}.`;
+ window.open('https://wa.me/'+cleanPhone(x.contact)+'?text='+encodeURIComponent(msg),'_blank');
+}
+
+let passLeadModal=null;
+function openPassLead(clientId){
+ const c=clients.find(x=>x.id===clientId);if(!c)return;
+ if(me.role==='agent' && c.agent_id!==me.id)return alert('You can only pass on your own lead.');
+ const agents=profiles.filter(p=>p.role==='agent' && p.id!==c.agent_id);
+ if(!agents.length)return alert('No other agent is available.');
+ const overlay=document.createElement('div');
+ overlay.style.cssText='position:fixed;inset:0;background:#0009;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px';
+ overlay.innerHTML=`<div class="card" style="max-width:560px;width:100%;border:2px solid var(--gold)">
+   <h2>Pass Lead On</h2>
+   <p><b>${esc(c.client_name)}</b> • ${esc(c.requirement_type||'Property')} • ${esc(c.project_name||'General')}</p>
+   <label>Pass to Agent</label><select id="passToAgent">${agents.map(a=>`<option value="${a.id}">${esc(a.full_name)}</option>`).join('')}</select>
+   <label>Transfer Notes</label><textarea id="passNotes" placeholder="Requirement, budget, alternate numbers, follow-up detail, anything important..."></textarea>
+   <div class="actions"><button class="primary" id="confirmPass">Pass Lead</button><button class="ghost" id="cancelPass">Cancel</button></div>
+ </div>`;
+ document.body.appendChild(overlay);passLeadModal=overlay;
+ overlay.querySelector('#cancelPass').onclick=()=>{overlay.remove();passLeadModal=null};
+ overlay.querySelector('#confirmPass').onclick=()=>passLead(clientId,overlay.querySelector('#passToAgent').value,overlay.querySelector('#passNotes').value);
+}
+async function passLead(clientId,toAgentId,notes){
+ const {error}=await sb.rpc('pass_lead',{p_client_id:clientId,p_to_agent_id:toAgentId,p_notes:notes||null});
+ if(error)return alert(error.message);
+ if(passLeadModal){passLeadModal.remove();passLeadModal=null}
+ alert('Lead passed successfully. Notifications sent to the receiving agent and management.');
+ await refreshAll();
+}
+
+function renderNotifications(){
+ const unread=notifications.filter(n=>!n.is_read).length;
+ notifBadge.textContent=unread;
+ notifBadge.classList.toggle('hidden',unread===0);
+ notificationsList.innerHTML=notifications.length?notifications.map(n=>`<div class="notice ${n.is_read?'':'unreadNotification'}">
+   <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><b>${esc(n.title)}</b><span class="muted">${new Date(n.created_at).toLocaleString()}</span></div>
+   <p>${esc(n.message)}</p>
+   <div class="actions">
+    ${!n.is_read?`<button class="secondary" onclick="markNotificationRead('${n.id}')">Mark Read</button>`:''}
+    ${n.related_client_id?`<button class="primary" onclick="addLeadToFollowup('${n.related_client_id}')">Add to Follow-up</button>`:''}
+   </div>
+ </div>`).join(''):'<span class="muted">No notifications.</span>';
+}
+async function markNotificationRead(id){
+ await sb.from('crm_notifications').update({is_read:true}).eq('id',id);
+ await refreshNotificationsOnly();
+}
+async function markAllNotificationsRead(){
+ const ids=notifications.filter(n=>!n.is_read).map(n=>n.id);if(!ids.length)return;
+ await sb.from('crm_notifications').update({is_read:true}).in('id',ids);
+ await refreshNotificationsOnly();
+}
+async function refreshNotificationsOnly(){
+ const {data}=await sb.from('crm_notifications').select('*').order('created_at',{ascending:false}).limit(200);
+ const previousUnread=new Set(notifications.filter(n=>!n.is_read).map(n=>n.id));
+ notifications=data||[];renderNotifications();renderClients();
+ const fresh=notifications.find(n=>!n.is_read && !previousUnread.has(n.id));
+ if(fresh){
+   if('Notification' in window && Notification.permission==='granted')new Notification(fresh.title,{body:fresh.message});
+   showTransferToast(fresh);
+ }
+}
+function showTransferToast(n){
+ const toast=document.createElement('div');
+ toast.style.cssText='position:fixed;right:18px;bottom:18px;z-index:9998;max-width:420px;background:#0d1b2d;border:2px solid var(--gold);border-radius:14px;padding:14px;box-shadow:0 14px 40px #0008';
+ toast.innerHTML=`<b>${esc(n.title)}</b><p>${esc(n.message)}</p><div class="actions"><button class="primary">OK</button></div>`;
+ document.body.appendChild(toast);toast.querySelector('button').onclick=async()=>{await markNotificationRead(n.id);toast.remove()};
+ setTimeout(()=>{if(document.body.contains(toast))toast.remove()},20000);
+}
+
+async function forgotPassword(){
+  const overlay=document.createElement('div');
+  overlay.style.cssText='position:fixed;inset:0;background:#000b;z-index:16000;display:flex;align-items:center;justify-content:center;padding:20px';
+  overlay.innerHTML=`<div class="card" style="max-width:560px;width:100%;text-align:center;border:2px solid var(--gold);box-shadow:0 0 35px rgba(226,178,81,.18)">
+    <h2 style="margin-top:0;color:#f0c467">Forgot Password?</h2>
+    <p style="font-size:20px;font-weight:900;line-height:1.5;margin:18px 0">Please contact Admin and get your new password.</p>
+    <p class="muted">For security, password recovery for CDB CRM users is handled by the Admin / CRM Manager. They can issue a new password from Users & Roles.</p>
+    <div class="actions" style="justify-content:center;margin-top:20px">
+      <button class="primary" id="forgotOkBtn">OK</button>
+    </div>
+  </div>`;
+  document.body.appendChild(overlay);
+  overlay.querySelector('#forgotOkBtn').onclick=()=>overlay.remove();
+}
+
+async function saveRecoveredPassword(){
+  const p1=newPassword.value,p2=confirmPassword.value;
+  if(p1.length<6){loginMsg.textContent='Password must be at least 6 characters.';return}
+  if(p1!==p2){loginMsg.textContent='Passwords do not match.';return}
+  const {error}=await sb.auth.updateUser({password:p1});
+  if(error){loginMsg.textContent=error.message;return}
+  loginMsg.textContent='Password updated successfully. You can continue using CRM.';
+  recoveryBox.classList.add('hidden');
+  newPassword.value='';confirmPassword.value='';
+}
+
+sb.auth.onAuthStateChange((event,session)=>{
+  if(event==='PASSWORD_RECOVERY'){
+    loginScreen.classList.remove('hidden');
+    app.classList.add('hidden');
+    recoveryBox.classList.remove('hidden');
+    loginMsg.textContent='Enter your new password below.';
+  }
+});
+
+
+async function toggleUserHold(userId,makeActive){
+ const {error}=await sb.rpc('set_user_active_state',{p_user_id:userId,p_is_active:makeActive});
+ if(error)return alert(error.message);
+ await refreshAll();
+ alert(makeActive?'Account activated.':'Account placed on HOLD. User will be blocked on next/current app start.');
+}
+async function editManagedUser(userId){
+ const u=profiles.find(x=>x.id===userId);if(!u)return;
+ const full_name=prompt('User display name:',u.full_name||'');if(full_name===null)return;
+ const email=prompt('Login email:',u.email||'');if(email===null)return;
+ const mobile=prompt('Mobile number with country code:',u.mobile||'');if(mobile===null)return;
+ if(!validMobile(mobile))return alert('Valid mobile number required.');
+ const {data,error}=await sb.functions.invoke('admin-manage-user',{body:{action:'update',user_id:userId,full_name:full_name.trim(),email:email.trim(),mobile:mobile.trim()}});
+ if(error)return alert('Update failed: '+error.message);
+ if(data?.error)return alert('Update failed: '+data.error);
+ await refreshAll();alert('User details updated.');
+}
+async function resetManagedPassword(userId){
+ const p=prompt('Enter new password (minimum 6 characters):');if(p===null)return;
+ if(p.length<6)return alert('Password must be at least 6 characters.');
+ const {data,error}=await sb.functions.invoke('admin-manage-user',{body:{action:'update',user_id:userId,password:p}});
+ if(error)return alert('Password update failed: '+error.message);
+ if(data?.error)return alert('Password update failed: '+data.error);
+ alert('Password changed successfully.');
+}
+async function deleteManagedUser(userId){
+ const u=profiles.find(x=>x.id===userId);if(!u)return;
+ if(!confirm(`Delete account ${u.full_name}? The system will refuse deletion if this user still owns CRM data.`))return;
+ const {data,error}=await sb.functions.invoke('admin-manage-user',{body:{action:'delete',user_id:userId}});
+ if(error)return alert('Delete failed: '+error.message);
+ if(data?.error)return alert('Delete failed: '+data.error);
+ await refreshAll();alert('User account deleted.');
+}
+
+async function createManagedUser(){
+  if(!isSuperManager())return alert('Only Manager or CRM Manager can create users.');
+  const full_name=uName.value.trim(),emailVal=uEmail.value.trim().toLowerCase(),mobileVal=uMobile.value.trim(),passwordVal=uPassword.value,role=uRole.value;
+  if(!full_name||!emailVal||passwordVal.length<6){userCreateMsg.textContent='Name, valid email and password (6+ chars) are required.';return}
+  if(!validMobile(mobileVal)){userCreateMsg.textContent='Valid mobile number is mandatory.';return}
+  userCreateMsg.textContent='Creating user...';
+  const {data,error}=await sb.functions.invoke('admin-create-user',{
+    body:{full_name,email:emailVal,mobile:mobileVal,password:passwordVal,role}
+  });
+  if(error){
+    let msg=error.message||'Unable to create user.';
+    try{
+      if(error.context){
+        const body=await error.context.json();
+        if(body?.error)msg=body.error;
+      }
+    }catch(e){}
+    userCreateMsg.textContent='Create failed: '+msg;
+    return;
+  }
+  if(data?.ok===false || data?.error){userCreateMsg.textContent='Create failed: '+(data.error||'Unable to create user.');return}
+  userCreateMsg.textContent=data?.message || `${roleLabel(role)} created successfully.`;
+  uName.value='';uEmail.value='';uMobile.value='';uPassword.value='';
+  await refreshAll();
+}
+
+function renderUsers(){
+ if(!isSuperManager())return;
+ usersRows.innerHTML=profiles.length?profiles.map(x=>`<tr>
+    <td><b>${esc(x.full_name)}</b></td>
+    <td>${esc(x.email||'—')}</td>
+    <td>${x.mobile?`<b>${esc(x.mobile)}</b>`:'<span class="pill lost">Missing</span>'}</td>
+    <td><span class="pill">${esc(roleLabel(x.role))}</span></td>
+    <td>${x.last_login_at?new Date(x.last_login_at).toLocaleString():'Never'}</td>
+    <td>${x.is_active===false?'<span class="pill lost">ON HOLD</span>':(x.id===me.id?'<span class="pill won">Current Session</span>':'<span class="pill won">Active</span>')}</td>
+    <td><div class="userActions">
+      <button class="secondary" onclick="editManagedUser('${x.id}')">Edit User</button>
+      <button class="primary" onclick="resetManagedPassword('${x.id}')">Change Password</button>
+      ${x.id!==me.id?`<button class="${x.is_active===false?'good':'ghost'}" onclick="toggleUserHold('${x.id}',${x.is_active===false?'true':'false'})">${x.is_active===false?'Activate':'Hold'}</button>`:''}
+      ${x.id!==me.id?`<button class="danger" onclick="deleteManagedUser('${x.id}')">Delete Account</button>`:''}
+    </div></td>
+  </tr>`).join(''):'<tr><td colspan="7" class="muted">No users.</td></tr>';
+}
+
+setInterval(()=>{if(me)checkDueReminders()},60000);
+setInterval(()=>{if(me)refreshNotificationsOnly()},30000);
+setInterval(async()=>{
+ if(!me)return;
+ const {data}=await sb.from('profiles').select('is_active').eq('id',me.id).single();
+ if(data?.is_active===false){
+   app.classList.add('hidden');loginScreen.classList.add('hidden');accountFreeze.classList.remove('hidden');
+   freezeUserName.textContent=me.full_name||'User';
+ }else if(!accountFreeze.classList.contains('hidden')){
+   location.reload();
+ }
+},15000);
+document.addEventListener('DOMContentLoaded',()=>{
+  if(window.invPrice)invPrice.addEventListener('input',updatePriceWords);
+  setTimeout(()=>{const s=document.getElementById('bismillahSplash');if(s)s.remove()},3300);
+});
+(async()=>{
+  await registerPWA();
+  dbStatus.textContent=IS_LOCAL_FILE?'Cloud ready — login to connect. Session will stay active while this file is open.':'Cloud ready — login to connect.';
+  dbStatus.className='notice ok';
+  if(IS_LOCAL_FILE)return;
+  try{
+    const {data:{session},error}=await sb.auth.getSession();
+    if(error){ console.warn('Session restore skipped:',error.message); return; }
+    if(session?.user)await boot(session.user);
+  }catch(e){ console.warn('Session restore skipped.'); }
+})();
+</script>
+</body>
+</html>

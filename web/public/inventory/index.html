@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FPN Live Inventory · Canton Sky Tower & Bahria Sky 2 | Friends Property Network</title>
+<meta name="description" content="Live available units, sizes, prices and payment plans for Canton Sky Tower and Bahria Sky 2, from Friends Property Network, Lahore.">
+<link rel="icon" href="/fpn-icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6ee;--card:#fff;--ink:#2b1a0e;--muted:#80684f;--line:#ecdfcc;--brown:#4a2a10;--accent:#7a3d12;--gold:#f5c76a;
+  --av:#2f9e44;--hold:#f08c00;--booked:#1c7ed6;--sold:#9aa0a6;--r:18px;--sh:0 8px 24px rgba(74,42,16,.08)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif}
+a{color:var(--accent)}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--brown);color:#fff}
+header .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+header img{height:54px;background:#fff;border-radius:8px;padding:4px}
+header h1{font:600 clamp(22px,3vw,32px)/1.1 Fredoka,sans-serif;margin:0;flex:1}
+header h1 small{display:block;font:600 13px Nunito,sans-serif;opacity:.8;margin-top:4px}
+.cta{display:flex;gap:8px;flex-wrap:wrap}
+.cta a{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;font-weight:800;text-decoration:none;font-size:14px;min-height:44px}
+.wa{background:#25d366;color:#fff}.call{background:#fff;color:var(--brown)}.mapl{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+</style>
+<header><div class="wrap">
+  <img src="/fpn-logo.png" alt="Friends Property Network">
+  <h1>Live inventory<small>Canton Sky Tower · Bahria Sky 2 · Friends Property Network, Lahore</small></h1>
+  <div class="cta">
+    <a class="wa" id="wa-top" href="https://wa.me/923224222522" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="call" href="tel:+923224222522">0322-4222522</a>
+    <a class="mapl" href="/">Property map</a>
+  </div>
+</div></header>
+
+<style>
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:18px 0 4px}
+.tabs button{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:10px 20px;font-weight:800;min-height:44px}
+.tabs button.on{background:var(--brown);border-color:var(--brown);color:#fff}
+.proj{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;margin-top:14px}
+@media(max-width:800px){.proj{grid-template-columns:minmax(0,1fr)}}
+.about,.stats{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--sh)}
+.about h2{font:600 34px/1.05 Fredoka,sans-serif;margin:0 0 6px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--muted);font-weight:700;font-size:14px}
+.about p{margin:10px 0 0}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{border-radius:14px;padding:10px 14px;background:color-mix(in srgb,var(--c) 10%,#fff);border-left:5px solid var(--c)}
+.stat b{display:block;font:600 30px/1 Fredoka,sans-serif;color:var(--c)}
+.stat span{font-size:13px;font-weight:700;color:var(--muted)}
+</style>
+<main class="wrap">
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <section class="proj">
+    <div class="about" id="about"><h2>Loading inventory…</h2></div>
+    <div class="stats" id="stats"></div>
+  </section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 12px}
+.filters select,.filters input{border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;font-size:16px;min-height:44px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;margin-left:auto;font-size:13px;font-weight:700;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:5px;vertical-align:-1px}
+.floors{display:flex;flex-direction:column;gap:10px}
+.floor{display:grid;grid-template-columns:90px minmax(0,1fr);gap:10px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px}
+.floor h3{margin:6px 0 0;font:600 16px Fredoka,sans-serif}
+.units{display:flex;flex-wrap:wrap;gap:8px}
+.unit{border:0;border-radius:12px;padding:8px 10px;min-width:104px;min-height:44px;text-align:left;background:color-mix(in srgb,var(--c) 14%,#fff);border-left:5px solid var(--c)}
+.unit b{display:block;font-size:14px}.unit small{display:block;font-size:12px;color:var(--muted)}
+.unit.dim{opacity:.55}
+.unit:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.empty{background:var(--card);border:1.5px dashed var(--line);border-radius:var(--r);padding:28px;text-align:center}
+.empty h3{font:600 22px Fredoka,sans-serif;margin:0 0 6px}
+.note{font-size:13px;color:var(--muted);margin:16px 0 40px}
+</style>
+  <div class="filters">
+    <select id="f-type" aria-label="Type"><option value="">All types</option></select>
+    <select id="f-beds" aria-label="Bedrooms"><option value="">Any bedrooms</option><option value="0">Studio</option><option value="1">1 bed</option><option value="2">2 beds</option><option value="3">3+ beds</option></select>
+    <select id="f-status" aria-label="Status"><option value="open">Available + on hold</option><option value="Available">Available only</option><option value="">All units</option></select>
+    <input id="f-max" type="number" inputmode="numeric" placeholder="Max budget (lakh)" aria-label="Maximum budget in lakh">
+    <div class="legend"><span><i style="background:var(--av)"></i>Available</span><span><i style="background:var(--hold)"></i>On hold</span><span><i style="background:var(--booked)"></i>Booked</span><span><i style="background:var(--sold)"></i>Sold</span></div>
+  </div>
+  <div class="floors" id="floors"></div>
+  <p class="note" id="note"></p>
+</main>
+
+<style>
+.sheet{position:fixed;inset:0;background:rgba(43,26,14,.45);display:flex;align-items:center;justify-content:center;padding:16px;z-index:9}
+.sheet[hidden]{display:none}
+.box{background:var(--card);border-radius:22px;max-width:420px;width:100%;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.box h3{font:600 26px Fredoka,sans-serif;margin:0}
+.box .st{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:999px;color:#fff;font-weight:800;font-size:13px}
+.box dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0}
+.box dt{color:var(--muted);font-weight:700}.box dd{margin:0;font-weight:800;text-align:right}
+.box .row{display:flex;gap:8px}.box .row a,.box .row button{flex:1;text-align:center;border-radius:999px;padding:12px;font-weight:800;text-decoration:none;min-height:44px;border:0}
+.box .close{background:var(--line)}
+</style>
+<div class="sheet" id="sheet" hidden><div class="box" role="dialog" aria-modal="true" aria-labelledby="u-title" id="box"></div></div>
+
+<script>
+{
+  const WA = '923224222522';
+  const COL = { Available: 'var(--av)', 'On hold': 'var(--hold)', Booked: 'var(--booked)', Sold: 'var(--sold)' };
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const pkr = (n) => n == null ? '—' : n >= 1e7 ? `Rs ${(n / 1e7).toFixed(n % 1e7 ? 2 : 0)} crore` : n >= 1e5 ? `Rs ${(n / 1e5).toFixed(n % 1e5 ? 1 : 0)} lakh` : `Rs ${n.toLocaleString('en-PK')}`;
+  const short = (n) => n == null ? '' : n >= 1e7 ? `${(n / 1e7).toFixed(2)} Cr` : `${(n / 1e5).toFixed(1)} L`;
+  const waLink = (msg) => `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+  const floorKey = (f) => { const m = String(f).match(/-?\d+/); return /ground|^g$/i.test(f) ? 0 : /lower|basement|^lg|^b/i.test(f) ? -1 : m ? +m[0] : 999; };
+  let data = { projects: [], units: [] }, current = null;
+  try { current = localStorage.getItem('fpn-inv-project'); } catch {}
+
+  async function load() {
+    try {
+      const r = await fetch('/api/inventory', { cache: 'no-store' });
+      const j = await r.json();
+      if (j.error) throw new Error(j.error);
+      data = j;
+      if (!data.projects.some((p) => p.name === current)) current = data.projects[0]?.name || null;
+      render();
+    } catch {
+      if (!data.projects.length) $('about').innerHTML = '<h2>Inventory abhi load nahi hui</h2><p>Thori der baad dobara koshish karein, ya WhatsApp par poochein.</p>';
+    }
+  }
+
+  function render() {
+    $('tabs').innerHTML = data.projects.map((p) => `<button role="tab" aria-selected="${p.name === current}" class="${p.name === current ? 'on' : ''}" data-p="${esc(p.name)}">${esc(p.name)}</button>`).join('');
+    $('tabs').querySelectorAll('button').forEach((b) => (b.onclick = () => { current = b.dataset.p; try { localStorage.setItem('fpn-inv-project', current); } catch {} render(); }));
+    const p = data.projects.find((x) => x.name === current);
+    if (!p) { $('about').innerHTML = '<h2>Inventory jald aa rahi hai</h2>'; $('stats').innerHTML = ''; $('floors').innerHTML = ''; return; }
+    const all = data.units.filter((u) => u.project === p.name);
+    $('wa-top').href = waLink(`Assalam o Alaikum, mujhe ${p.name} ki available inventory ke baare mein maloomat chahiye.`);
+    $('about').innerHTML = `<h2>${esc(p.name)}</h2><div class="facts">${[p.location, p.developer && `By ${p.developer}`, p.possession && `Possession: ${p.possession}`].filter(Boolean).map((x) => `<span>${esc(x)}</span>`).join('')}</div>${p.about ? `<p>${esc(p.about)}</p>` : ''}${p.link ? `<p><a href="${esc(p.link)}" target="_blank" rel="noopener">Brochure / video dekhein</a></p>` : ''}`;
+    const count = (s) => all.filter((u) => u.status === s).length;
+    $('stats').innerHTML = ['Available', 'On hold', 'Booked', 'Sold'].map((s) => `<div class="stat" style="--c:${COL[s]}"><b>${count(s)}</b><span>${s}</span></div>`).join('');
+    const types = [...new Set(all.map((u) => u.type).filter(Boolean))].sort();
+    const ft = $('f-type'), keep = ft.value;
+    ft.innerHTML = '<option value="">All types</option>' + types.map((t) => `<option ${t === keep ? 'selected' : ''}>${esc(t)}</option>`).join('');
+    draw(all, p);
+  }
+
+  function draw(all, p) {
+    const t = $('f-type').value, b = $('f-beds').value, st = $('f-status').value, max = Number($('f-max').value) * 1e5 || 0;
+    const fits = (u) => (!t || u.type === t) && (b === '' || (b === '3' ? (u.beds || 0) >= 3 : (u.beds || 0) === +b)) && (!max || (u.price || 0) <= max);
+    const showStatus = (u) => st === '' || (st === 'open' ? ['Available', 'On hold'].includes(u.status) : u.status === st);
+    const list = all.filter((u) => showStatus(u));
+    if (!all.length) {
+      $('floors').innerHTML = `<div class="empty"><h3>${esc(p.name)} ki inventory jald yahan hogi</h3><p>Abhi ke liye available units, size aur payment plan WhatsApp par poochein.</p><p><a class="unit" style="--c:#25d366;display:inline-block;text-decoration:none" href="${waLink(`Assalam o Alaikum, mujhe ${p.name} ki available units chahiye.`)}" target="_blank" rel="noopener"><b>WhatsApp 0322-4222522</b></a></p></div>`;
+    } else {
+      const floors = new Map();
+      for (const u of list) { if (!floors.has(u.floor)) floors.set(u.floor, []); floors.get(u.floor).push(u); }
+      const order = [...floors.keys()].sort((a, c) => floorKey(c) - floorKey(a) || String(a).localeCompare(String(c)));
+      $('floors').innerHTML = order.length ? order.map((f) => `<div class="floor"><h3>${esc(f || '—')}</h3><div class="units">${floors.get(f).sort((a, c) => String(a.unit).localeCompare(String(c.unit), undefined, { numeric: true })).map((u) => `<button class="unit ${fits(u) ? '' : 'dim'}" style="--c:${COL[u.status] || 'var(--av)'}" data-k="${esc(u.project + '|' + u.unit)}"><b>${esc(u.unit)}</b><small>${esc([u.type, u.beds != null ? (u.beds ? `${u.beds} bed` : 'Studio') : '', u.sqft ? `${u.sqft.toLocaleString('en-PK')} sq ft` : ''].filter(Boolean).join(' · '))}</small><small>${u.price ? short(u.price) : esc(u.status)}</small></button>`).join('')}</div></div>`).join('')
+        : '<div class="empty"><h3>Is filter mein koi unit nahi</h3><p>Filter badal kar dekhein ya WhatsApp par poochein.</p></div>';
+      $('floors').querySelectorAll('.unit[data-k]').forEach((el) => (el.onclick = () => open(all.find((u) => u.project + '|' + u.unit === el.dataset.k))));
+    }
+    const newest = data.units.map((u) => u.updated).filter(Boolean).sort((a, c) => toDate(c) - toDate(a))[0];
+    $('note').textContent = `Units, prices and status come from Friends Property Network's live sheet and refresh every 5 minutes${newest ? ` · last change ${newest}` : ''}. Prices can change; please confirm on WhatsApp before booking.`;
+  }
+  const toDate = (s) => { const [d, m, y] = String(s).split(/[\/\-.]/).map(Number); return new Date(y, (m || 1) - 1, d || 1).getTime() || 0; };
+
+  function open(u) {
+    if (!u) return;
+    $('box').innerHTML = `<h3 id="u-title">${esc(u.project)} · ${esc(u.unit)}</h3><span class="st" style="background:${COL[u.status] || 'var(--av)'}">${esc(u.status)}</span>
+      <dl><dt>Floor</dt><dd>${esc(u.floor || '—')}</dd><dt>Type</dt><dd>${esc(u.type || '—')}</dd><dt>Bedrooms</dt><dd>${u.beds == null ? '—' : u.beds || 'Studio'}</dd>
+      <dt>Size</dt><dd>${u.sqft ? `${u.sqft.toLocaleString('en-PK')} sq ft` : '—'}</dd><dt>Total price</dt><dd>${pkr(u.price)}</dd>
+      <dt>Down payment</dt><dd>${pkr(u.down)}</dd><dt>Monthly instalment</dt><dd>${pkr(u.monthly)}</dd></dl>
+      <div class="row"><a class="wa" href="${waLink(`Assalam o Alaikum, mujhe ${u.project} mein unit ${u.unit} (${u.floor} floor) ke baare mein maloomat chahiye.`)}" target="_blank" rel="noopener">WhatsApp about this unit</a><button class="close" id="u-close">Close</button></div>`;
+    $('sheet').hidden = false; $('u-close').focus();
+    $('u-close').onclick = () => ($('sheet').hidden = true);
+  }
+  $('sheet').onclick = (e) => { if (e.target === $('sheet')) $('sheet').hidden = true; };
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') $('sheet').hidden = true; });
+  for (const id of ['f-type', 'f-beds', 'f-status', 'f-max']) $(id).addEventListener('input', () => render());
+  load();
+  setInterval(load, 5 * 60 * 1000);
+}
+</script>
+</body>
+</html>

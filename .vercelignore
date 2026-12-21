@@ -1,0 +1,4 @@
+pipeline/cache
+pipeline/out
+**/node_modules
+web/dist

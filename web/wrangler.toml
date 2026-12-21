@@ -1,0 +1,5 @@
+# Cloudflare Pages (free, unlimited bandwidth). Project root: web/ · build: npm run build · output: dist
+# The Claude connector runs from web/functions/mcp.js at /mcp.
+name = "ghar-map"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-08-01"

@@ -1,0 +1,15 @@
+{
+  "name": "ghar-map",
+  "version": "1.0.0",
+  "description": "Every housing society in Lahore on one map: rents, prices, LDA approval and what is nearby.",
+  "type": "module",
+  "bin": {
+    "gharmap": "cli/gharmap.mjs"
+  },
+  "files": [
+    "cli",
+    "web/src/filters.js"
+  ],
+  "license": "MIT",
+  "author": "Abdullah Ibn Talha"
+}

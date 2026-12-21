@@ -1,0 +1,32 @@
+pipeline/cache/
+pipeline/cache_*.log
+pipeline/out/*/osm_buildings.geojson
+node_modules/
+web/dist/
+.DS_Store
+__pycache__/
+.pytest_cache/
+.gstack/
+
+pipeline/cache_*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build and deployment
+dist/
+build/
+.vercel/
+.netlify/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+

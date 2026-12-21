@@ -55,9 +55,15 @@ async function load() {
   const { lat, lng } = place;
   const f = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=Asia%2FKarachi&forecast_days=4`;
   const a = `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lng}&current=us_aqi,pm2_5&timezone=Asia%2FKarachi`;
+  try { // shared, edge-cached copy first; straight from Open-Meteo if that is not there (local dev, other hosts)
+    const r = await fetch(`/api/weather?lat=${lat.toFixed(2)}&lng=${lng.toFixed(2)}`);
+    const j = r.ok ? await r.json() : null;
+    if (j?.weather?.current) { render(j.weather, j.air); return; }
+  } catch { /* fall through */ }
   try {
     const [w, q] = await Promise.all([fetch(f).then((r) => r.json()), fetch(a).then((r) => r.json()).catch(() => null)]);
-    render(w, q);
+    if (!w?.current) throw new Error('no weather');
+    render(w, q?.error ? null : q);
   } catch { chip.innerHTML = '<span class="wx-i">🌡️</span> Weather unavailable'; }
 }
 

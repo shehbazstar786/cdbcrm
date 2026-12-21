@@ -2,6 +2,10 @@ import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
 const COLORS = { match: '#c0581c', likely: '#f2a516', probable: '#e0a872', unknown: '#cdbca6', no: '#efe4d3' };
+// 3D city: every OpenStreetMap building, raised to its height and coloured from low (pale) to tall (deep).
+const CITY_H = ['interpolate', ['linear'], ['zoom'], 12.5, 0, 13.5, ['coalesce', ['get', 'render_height'], 6]];
+const ramp = (a, b, c) => ['interpolate', ['linear'], ['coalesce', ['get', 'render_height'], 6], 0, a, 15, b, 60, c];
+const CITY_RAMP = { light: ramp('#efe2cc', '#d9b98f', '#8a5a2b'), dark: ramp('#3a3a40', '#6b5a48', '#c9a36a'), night: ramp('#2e2016', '#5a3d26', '#d39a5c') };
 export const OVERVIEW = { center: [77.065, 28.425], zoom: 12.4, pitch: 50, bearing: 0 };
 
 const stateColor = (fallback) => ['case',
@@ -17,9 +21,9 @@ export function createMap(container, { mobile }) {
     pitch: mobile ? 45 : 0,
     bearing: 0,
     maxPitch: 70,
-    dragRotate: false,      // north stays up, like Google Maps
-    pitchWithRotate: false,
-    touchPitch: false,
+    dragRotate: true,       // right-drag or Ctrl-drag to turn the map; two fingers on phones
+    pitchWithRotate: true,
+    touchPitch: true,
     style: {
       version: 8,
       projection: { type: 'globe' },
@@ -37,14 +41,14 @@ export function createMap(container, { mobile }) {
         { id: 'roads', type: 'line', source: 'omt', 'source-layer': 'transportation',
           filter: ['in', ['get', 'class'], ['literal', ['motorway', 'trunk', 'primary', 'secondary']]],
           paint: { 'line-color': '#ffb38a', 'line-opacity': 0.2, 'line-width': ['interpolate', ['linear'], ['zoom'], 10, 0.5, 16, 2.5], 'line-blur': 1 } },
-        { id: 'city', type: 'fill-extrusion', source: 'omt', 'source-layer': 'building', minzoom: 13,
-          paint: { 'fill-extrusion-color': '#2e2016', 'fill-extrusion-height': ['coalesce', ['get', 'render_height'], 8],
-            'fill-extrusion-base': ['coalesce', ['get', 'render_min_height'], 0], 'fill-extrusion-opacity': 0.85 } },
+        { id: 'city', type: 'fill-extrusion', source: 'omt', 'source-layer': 'building', minzoom: 12.5,
+          paint: { 'fill-extrusion-color': CITY_RAMP.light, 'fill-extrusion-height': CITY_H,
+            'fill-extrusion-base': ['coalesce', ['get', 'render_min_height'], 0],
+            'fill-extrusion-opacity': ['interpolate', ['linear'], ['zoom'], 12.5, 0, 13.5, 0.92], 'fill-extrusion-vertical-gradient': true } },
       ],
     },
   });
-  map.touchZoomRotate.disableRotation();
-  map.keyboard.disableRotation();
+  map.addControl(new maplibregl.NavigationControl({ showZoom: false, visualizePitch: true }), 'bottom-right');
   map.addControl(new maplibregl.ScaleControl({ unit: 'metric', maxWidth: 90 }), 'bottom-right');
   return map;
 }
@@ -172,7 +176,8 @@ export function setBaseMode(map, mode) {
   map.setLayoutProperty('lbl-metro', 'visibility', streetsLike ? 'visible' : 'none');
   for (const [id, props] of Object.entries(mode === 'light' ? LIGHT : DARK)) for (const [k, v] of Object.entries(props)) map.setPaintProperty(id, k, v);
   const c = PALETTES[mode];
-  map.setPaintProperty('city', 'fill-extrusion-color', c.city);
+  map.setPaintProperty('city', 'fill-extrusion-color', CITY_RAMP[mode === 'light' ? 'light' : mode === 'night' ? 'night' : 'dark']);
+  map.setLight({ anchor: 'map', position: [1.4, 210, 35], color: '#fff4e0', intensity: mode === 'light' ? 0.35 : 0.5 });
   for (const [id, prop] of [['bld', 'fill-extrusion-color'], ['site-fill', 'fill-color'], ['site-line', 'line-color'], ['glow', 'circle-color']]) map.setPaintProperty(id, prop, colorBy(c));
   map.setPaintProperty('labels', 'text-color', c.label);
   map.setPaintProperty('labels', 'text-halo-color', c.halo);

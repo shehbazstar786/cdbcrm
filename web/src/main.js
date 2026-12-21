@@ -1,5 +1,6 @@
 import './style.css';
 import maplibregl from 'maplibre-gl';
+import { addTrafficLayers, initWeather, LIVE_TRAFFIC, setTraffic, setWeatherPlace } from './extras.js';
 import { addBaseLayers, addSocietyLayers, BASE_MODES, createMap, OVERVIEW, setBaseMode, setHighlights, setSelected, setStates, startPulse } from './map.js';
 import { searchSocieties } from './search.js';
 import { createFeed } from './feed.js';
@@ -94,7 +95,9 @@ async function boot() {
   map.once('style.load', () => {
     addSocietyLayers(map, shapes, points);
     addBaseLayers(map);
+    addTrafficLayers(map, 'site-fill');
     setBaseMode(map, baseMode);
+    setTraffic(map, trafficOn);
     setHighlights(map, highlights);
     startPulse(map);
     // any hand on the map stops a running tour
@@ -404,6 +407,7 @@ function openSociety(sid, { fly = true } = {}) {
   if (fly && map) map.flyTo({ center: [s.lng, s.lat], zoom: mobile ? 15.4 : 16.2, pitch: is3d ? 55 : 0, bearing: 0, duration: 2600, essential: true,
     offset: mobile ? [0, -80] : [-180, 0] });
   document.body.classList.add('has-card');
+  setWeatherPlace(s.name, s.lat, s.lng);
   if (mobile) showMobile('society');
   renderCard(s);
   feed.play(sid);
@@ -415,6 +419,7 @@ function closeCard() {
   if (mobile) showMobile('search');
   if (map && selected) setSelected(map, null, selected);
   selected = null;
+  setWeatherPlace(BRAND.city, 31.5204, 74.3587);
   feed?.ambient();
 }
 
@@ -619,7 +624,7 @@ function exportResults() {
 }
 
 // ---------- map buttons and theme ----------
-let is3d = true, youMarker = null;
+let is3d = true, youMarker = null, trafficOn = store.get('ff-traffic', true);
 const SUN = '<svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8"/></svg>';
 const MOON = '<svg viewBox="0 0 24 24" width="16" height="16"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
 function setBase(mode) {
@@ -651,6 +656,11 @@ function buildControls() {
       map.flyTo({ center: at, zoom: 15, bearing: 0, duration: 2000 });
     }, () => { $('ctl-locate').classList.remove('busy'); toast('Could not get your location.'); }, { enableHighAccuracy: true, timeout: 10000 });
   };
+  const tb = $('btn-traffic');
+  const paintTraffic = () => { tb.classList.toggle('live', trafficOn); tb.title = LIVE_TRAFFIC ? 'Live traffic (TomTom)' : 'Main roads flow view (live traffic colours need setup)'; };
+  tb.onclick = () => { trafficOn = !trafficOn; store.set('ff-traffic', trafficOn); paintTraffic(); if (map?.getLayer?.('flow-dash')) setTraffic(map, trafficOn); toast(trafficOn ? (LIVE_TRAFFIC ? 'Live traffic on' : 'Main roads flow on') : 'Traffic off'); };
+  paintTraffic();
+  initWeather($('btn-weather'), $('wx-panel'));
   $('layers-btn').onclick = () => $('layers').classList.toggle('open');
   document.querySelectorAll('#layers button[data-mode]').forEach((b) => (b.onclick = () => { setBase(b.dataset.mode); $('layers').classList.remove('open'); }));
   $('btn-theme').onclick = () => setBase(baseMode === 'light' ? 'streets' : 'light');

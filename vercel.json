@@ -1,1 +1,1 @@
-{"rewrites":[{"source":"/((?!api/|logo|favicon).*)","destination":"/api/index?path=/$1"}],"crons":[{"path":"/api/sync","schedule":"20 3 * * *"}]}
+{"rewrites": [{"source": "/((?!api/|logo|favicon|7c1e4b9a2f604d3e8a5b91c07d26ef38).*)", "destination": "/api/index?path=/$1"}], "crons": [{"path": "/api/sync", "schedule": "20 3 * * *"}]}

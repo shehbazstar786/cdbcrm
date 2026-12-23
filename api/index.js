@@ -1,6 +1,6 @@
 import { videos, CHANNEL } from '../lib/store.js';
 import { ARTICLES } from '../lib/articles.js';
-const SITE = 'https://videos.friendspropertynetwork.com', MAIN = 'https://www.friendspropertynetwork.com', PHONE = '0322-4222522', WA = '923224222522';
+const SITE = 'https://video.friendspropertynetwork.com', MAIN = 'https://www.friendspropertynetwork.com', PHONE = '0322-4222522', WA = '923224222522';
 const E = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const J = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const TOPICS = [

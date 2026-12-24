@@ -41,7 +41,7 @@ const crumbs = a => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 function videoPage(v, all) {
   const a = ARTICLES[v.id] || {}, t = clean(v.title), u = path(v), d = v.description || '';
   const lines = d.split('\n'), ch = lines.map(l => /^\s*((?:\d{1,2}:)?\d{1,2}:\d{2})\s+[-–]?\s*(.+)/.exec(l)).filter(Boolean).map(m => [m[1], m[2].trim()]);
-  const rest = lines.filter(l => !/^\s*(?:\d{1,2}:)?\d{1,2}:\d{2}\s+/.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  const rest = lines.filter(l => !/^\s*(?:\d{1,2}:)?\d{1,2}:\d{2}\s+/.test(l)).join('\n').replace(/^.*https:\/\/video\.friendspropertynetwork\.com\/v\/\S*.*$/gm, '').replace(/\n{3,}/g, '\n\n').trim();
   const total = v.duration ? sec(dur(v.duration)) : 0, desc = cut(summary(v) || `${t}. Friends Property Network ki video.`, 155);
   const top = TOPICS.filter(x => x[2].test(text(v))), link = LINKS.find(l => l[0].test(text(v)));
   const rel = [...(a.related || []).map(i => all.find(x => x.id === i)).filter(Boolean), ...all.filter(x => x.id !== v.id && !(a.related || []).includes(x.id) && top.some(k => k[2].test(text(x)))), ...all.filter(x => x.id !== v.id)].filter((x, i, l) => l.indexOf(x) === i).slice(0, 6);
